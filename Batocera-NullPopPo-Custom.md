@@ -7,6 +7,10 @@
 - Official32: 公式Batocera32相当
 - MyCustom: マイカスタム版
 
+### テーマ別
+
+- _For16Buttons: 16ボタン対応
+
 ## Changed
 
 パッケージのソース参照先差し替えのみ
