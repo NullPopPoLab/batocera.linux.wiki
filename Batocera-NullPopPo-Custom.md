@@ -24,8 +24,7 @@
 
 ## Changed
 
-パッケージのソース参照先差し替えのみ
-- [EmulationStation](https://github.com/NullPopPoLab/batocera-emulationstation)
+リポジトリ壊れたので一旦公式ソースからやりなおし。
 
 ## Problem
 
