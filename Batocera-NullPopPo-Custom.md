@@ -2,7 +2,7 @@
 あくまで個人的ということで、リリースとか本家にプルリクとかしないよ。
 
 自前でビルドしたい人は
-[先人の茨道](https://github.com/NullPopPoLab/batocera.linux/wiki/%E8%87%AA%E5%89%8D%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)
+[先人の獣道](https://github.com/NullPopPoLab/batocera.linux/wiki/%E8%87%AA%E5%89%8D%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)
 を辿ると少しは楽かもしれない。
 ただし、フルビルドにン十時間の世界なので覚悟よろし。
 
