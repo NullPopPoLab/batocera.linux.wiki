@@ -4,17 +4,21 @@
 ## Branches
 
 - origin: 元ソース追跡用
-- Official32: 公式Batocera32相当
+- OfficialWIP*: 公式WIP相当 (サフィクスは日付)
 - MyCustom: マイカスタム版
 
 ### テーマ別
 
 - _For16Buttons: 16ボタン対応
 
+### 放棄
+
+- Official32: 公式Batocera32相当 (ビルド通らなくなったので没)
+
 ## Changed
 
 パッケージのソース参照先差し替えのみ
-- [EmulationStation](https://github.com/NullPopPoLab/EmulationStation)
+- [EmulationStation](https://github.com/NullPopPoLab/batocera-emulationstation)
 
 ## Problem
 
