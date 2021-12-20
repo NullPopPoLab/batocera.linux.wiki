@@ -21,6 +21,7 @@
 - _For16Buttons: 16ボタン対応
   - せっかくMD,SS,N64とか対応してるのに表面右にちゃんと6ボタン載ってるゲームコントローラが使えないとは困ったもんだ
     - とりあえずXinputでデファクト退化させたMicrosoftが悪い
+  - 現状のMyCustomではlibretro系コアのみC,Z,Menuボタンへのアサイン可
 
 ### 放棄
 
@@ -45,10 +46,11 @@ ERROR 404: Not Found.
 ## ToDo 
 
 - 16ボタン対応
-  - 各コアでの追加対応を要する
-
-→ ひとまず、EmulationStationでC,Z,Menuボタン追加。
-実際に使うためには各コアでの対応も要する。
+  - MDでは A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
+  - SSでは A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
+  - N64では A→C右 B→C下 C→A X→C上 Y→C左 Z→B L1→L R1→R R2→Z を既定アサインとする
+  - libretroでのOptボタン部分がemulationstationでnullになってしまっているので、emulationstationにもOptボタンを追加しとく
+  - その他、各コアでの追加対応を要する
 
 - PC系のディスク関連
   - m3uでのディスクセット定義に完全対応したい
