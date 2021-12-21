@@ -47,7 +47,7 @@ ERROR 404: Not Found.
 
 - 16ボタン対応
   - MDでは A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
-    - 重複定義可能なコアでは L2→START も既定アサインとする
+    - 重複定義可能なコアでは SELECT→MODE L1→MODE L2→START も既定アサインとする
   - SSでは A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
     - 重複定義可能なコアでは L2→START も既定アサインとする
   - N64では A→C右 B→C下 C→A X→C上 Y→C左 Z→B L1→L R1→R R2→Z を既定アサインとする
