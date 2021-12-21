@@ -58,7 +58,6 @@ ERROR 404: Not Found.
   - NGもちと考えどころだが、 A→D B→B X→C Y→D を既定アサインとする
     - 重複定義可能なコアでは C→C Z→D も既定アサインとする
     - でもできれば C→A X→D Y→C Z→B なアサインセットも欲しいなぁ
-  - libretroでのOptボタン部分がemulationstationでnullになってしまっているので、emulationstationにもOptボタンを追加しとく
   - その他、各コアでの追加対応を要する
 
 - PC系のディスク関連
