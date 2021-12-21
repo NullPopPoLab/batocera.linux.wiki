@@ -47,8 +47,18 @@ ERROR 404: Not Found.
 
 - 16ボタン対応
   - MDでは A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
+    - 重複定義可能なコアでは L2→START も既定アサインとする
   - SSでは A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
+    - 重複定義可能なコアでは L2→START も既定アサインとする
   - N64では A→C右 B→C下 C→A X→C上 Y→C左 Z→B L1→L R1→R R2→Z を既定アサインとする
+    - 重複定義可能なコアでは L2→START も既定アサインとする
+  - FCでは A→A B→B を既定アサインとする
+    - 重複定義可能なコアでは C→START X→B Y→START Z→SELECT L1→SELECT L2→START も既定アサインとする
+  - SMSもFC同様のアサインで
+  - PCEはちと考えどころだが、大部分は2ボタン仕様なのでFC同様のアサインでよさげ
+  - NGもちと考えどころだが、 A→D B→B X→C Y→D を既定アサインとする
+    - 重複定義可能なコアでは C→C Z→D L1→SELECT L2→START も既定アサインとする
+    - でもできれば C→A X→D Y→C Z→B なアサインセットも欲しいなぁ
   - libretroでのOptボタン部分がemulationstationでnullになってしまっているので、emulationstationにもOptボタンを追加しとく
   - その他、各コアでの追加対応を要する
 
