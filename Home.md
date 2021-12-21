@@ -32,6 +32,7 @@
 - _For16Buttons
   - emulationstation: C,Z,Menu ボタン定義追加
   - retroarch: C,Z,Menu,Opt ボタン定義追加(Optはretroarch単体での16ボタン対応の名残)
+    - 要らないんだけど、ハードコードな箇所多くて外せない
 
 ## Problem
 
@@ -50,9 +51,9 @@ ERROR 404: Not Found.
     - 重複定義可能なコアでは SELECT→MODE も既定アサインとする
   - SSでは A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
   - N64では A→C右 B→C下 C→A X→C上 Y→C左 Z→B L1→L R1→R R2→Z を既定アサインとする
-  - FCでは A→A B→B を既定アサインとする
+  - FC,GB,GBAでは A→A B→B を既定アサインとする
     - 重複定義可能なコアでは C→START Z→SELECT も既定アサインとする
-  - SMSもFC同様のアサインで
+  - SMS,GGもFC同様のアサインで
   - PCEはちと考えどころだが、大部分は2ボタン仕様なのでFC同様のアサインでよさげ
   - NGもちと考えどころだが、 A→D B→B X→C Y→D を既定アサインとする
     - 重複定義可能なコアでは C→C Z→D も既定アサインとする
