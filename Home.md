@@ -39,6 +39,11 @@
 
 ## Problem
 
+### 追加ボタンアイコン
+
+batocera-emulationstation/resources/help/button_c.svg とか。
+文字入れてるはずなのに枠しか出てこない理由がよくわかんない。
+
 ### 404の罠
 
 以前、パッケージのソース拾いにいくところで
