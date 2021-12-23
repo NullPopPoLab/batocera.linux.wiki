@@ -58,6 +58,7 @@ ERROR 404: Not Found.
 ## ToDo 
 
 - 16ボタン対応
+  - どうやら、retroarch全コアで retro_set_input_state 32bit化が要るらしい
   - MDでは A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
     - 重複定義可能なコアでは SELECT→MODE も既定アサインとする
   - SSでは A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
