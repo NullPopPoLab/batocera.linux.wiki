@@ -24,7 +24,7 @@
   - せっかくMD,SS,N64とか対応してるのに表面右にちゃんと6ボタン載ってるゲームコントローラが使えないとは困ったもんだ
     - とりあえずXinputでデファクト退化させたMicrosoftが悪い
   - 現状のMyCustomではlibretro系コアのみC,Z,Menuボタンへのアサイン可
-    - ただし実際の操作で反応しないし、retroarchcustom.cfg にも保存されない
+    - ただし実際の操作で反応しない
 
 ### 放棄
 
@@ -35,7 +35,10 @@
 - _For16Buttons
   - emulationstation: C,Z,Menu ボタン定義追加
   - retroarch: C,Z,Menu,Opt ボタン定義追加(Optはretroarch単体での16ボタン対応の名残)
-    - 要らないんだけど、ハードコードな箇所多くて外せない
+    - Opt要らないんだけど、ハードコードな箇所多くて外せない
+    - 方向キー含めて16ボタン決め打ちになってたところ無理矢理20に増やしてる
+      - input_driver.state は32bitに拡張
+        - ただしアナログ入力値は16bitのまま+符号拡張
 
 ## Problem
 
