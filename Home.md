@@ -15,6 +15,7 @@
 - MyCustom: マイカスタム版
 - \_\_Issue_*: 問題調査用
 - \_\_KB_*: ちょっとした情報提示用
+- \_\_Issue_*: テスト用
 
 ### テーマ別 
 
@@ -24,8 +25,6 @@
   - せっかくMD,SS,N64とか対応してるのに表面右にちゃんと6ボタン載ってるゲームコントローラが使えないとは困ったもんだ
     - とりあえずXinputでデファクト退化させたMicrosoftが悪い
   - 現状のMyCustomではlibretro系コアのみC,Z,Menuボタンへのアサイン可
-    - ただし実際の操作で反応しない
-      - 入力情報が方向キー含めて16bitで切られることがわかっている、要32bit化
 
 ### 放棄
 
@@ -40,6 +39,7 @@
     - 方向キー含めて16ボタン決め打ちになってたところ無理矢理20に増やしてる
       - input_driver.state は32bitに拡張
         - ただしアナログ入力値は16bitのまま+符号拡張
+    - autoconf側が未アサインのままだとremap側だけ設定しても動作しないらしい
 
 ## Problem
 
@@ -60,6 +60,7 @@ ERROR 404: Not Found.
 
 - 16ボタン対応
   - どうやら、retroarch全コアで retro_set_input_state 32bit化が要るらしい
+    - retro_input_state_t の返値も32bit化要りそうだが、未対応なんか動いてる
   - MDでは A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
     - 重複定義可能なコアでは SELECT→MODE も既定アサインとする
   - SSでは A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
