@@ -24,12 +24,12 @@
 - _Bezelfree: 初期設定でベゼルoff
 - _CreateRetroarchInputsDirectory: RetroArchでコントローラ別設定が保存できない問題対策
 - _For16Buttons: 16ボタン対応
-  - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
   - せっかくMD,SS,N64とか対応してるのに表面右にちゃんと6ボタン載ってるゲームコントローラが使えないとは困ったもんだ
     - とりあえずXinputでデファクト退化させたMicrosoftが悪い
   - C,Z,Menuボタン追加
     - RetroArchでアサイン対応
       - ただしまだ認識されないケースがある模様
+  - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
 - _MaxPlayersRealistically: 最大プレイヤー数初期値をほどほどに抑える
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
   - RetroArch: 6設定(ガーディアンヒーローズ想定)
