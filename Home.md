@@ -22,6 +22,7 @@
 ブランチ元と差分とる趣旨
 
 - _Bezelfree: 初期設定でベゼルoff
+  - になってない。
 - _CreateRetroarchInputsDirectory: RetroArchでコントローラ別設定が保存できない問題対策
 - _For16Buttons: 16ボタン対応
   - せっかくMD,SS,N64とか対応してるのに表面右にちゃんと6ボタン載ってるゲームコントローラが使えないとは困ったもんだ
