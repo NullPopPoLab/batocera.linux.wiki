@@ -21,11 +21,16 @@
 
 ブランチ元と差分とる趣旨
 
+- _Bezelfree: 初期設定でベゼルoff
+- _CreateRetroarchInputsDirectory: RetroArchでコントローラ別設定が保存できない問題対策
 - _For16Buttons: 16ボタン対応
   - せっかくMD,SS,N64とか対応してるのに表面右にちゃんと6ボタン載ってるゲームコントローラが使えないとは困ったもんだ
     - とりあえずXinputでデファクト退化させたMicrosoftが悪い
-  - 現状のMyCustomではlibretro系コアのみC,Z,Menuボタンへのアサイン可
-- _Create_RetroArch_Inputs_Directory: RetroArchでコントローラ別設定が保存できない問題対策
+  - C,Z,Menuボタン追加
+    - RetroArchでアサイン対応
+      - ただしまだ認識されないケースがある模様
+- _MaxPlayersRealistically: 最大プレイヤー数初期値をほどほどに抑える
+  - RetroArch: 6設定(ガーディアンヒーローズ想定)
 
 ### 放棄
 
@@ -100,6 +105,6 @@ ERROR 404: Not Found.
 
 - MSX系のホームメニューで1,2,2+,tRを分ける意味ないよね
   - ただしゲーム毎のマシン選択は要る
-- ベゼル要らんぬ、毎度設定しなおすのめんどい
 - mameとかどーでもいーしビルドくっそ重いからいっそのこと外しちゃいたいなぁ
+  - 初期ビルド済で安定さえしてれば害ないし下手にいぢるとまた壊れるから躊躇
 - KODIの存在意義が謎なので、外していいか検討の余地
