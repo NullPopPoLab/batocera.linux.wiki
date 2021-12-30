@@ -25,6 +25,7 @@
   - せっかくMD,SS,N64とか対応してるのに表面右にちゃんと6ボタン載ってるゲームコントローラが使えないとは困ったもんだ
     - とりあえずXinputでデファクト退化させたMicrosoftが悪い
   - 現状のMyCustomではlibretro系コアのみC,Z,Menuボタンへのアサイン可
+- _Create_RetroArch_Inputs_Directory: RetroArchでコントローラ別設定が保存できない問題対策
 
 ### 放棄
 
