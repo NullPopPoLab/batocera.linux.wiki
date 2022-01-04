@@ -23,7 +23,9 @@
 (*) はMyCustom反映済  
 
 - _Bezelfree: 初期設定でベゼルoff
-  - になってない。
+- _ConfigInitializer: 未設定時の規定値と初期設定値を区別
+  - 初期設定後も未設定扱いされる問題の対策
+  - EmulationStationのみ対応
 - _CreateRetroarchInputsDirectory(*): RetroArchでコントローラ別設定が保存できない問題対策
 - _For16Buttons(*): 16ボタン対応
   - せっかくMD,SS,N64とか対応してるんだから表面右にちゃんと6ボタン載ってるゲームコントローラ使いたい
