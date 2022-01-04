@@ -10,7 +10,7 @@
 
 ## Branches
 
-- origin: 元ソース追跡用
+- master: 元ソース追跡用
 - OfficialWIP*: 公式WIP相当 (サフィクスは日付)
 - MyCustom: マイカスタム版
 - \_\_Issue_*: 問題調査用
