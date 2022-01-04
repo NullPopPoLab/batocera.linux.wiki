@@ -10,7 +10,7 @@
 
 ## Branches
 
-- master: 元ソース追跡用
+- master: 元ソース追跡用 (だから単純にgit cloneだけでは公式スナップショットでしかないよ)
 - OfficialWIP*: 公式WIP相当 (サフィクスは日付)
 - MyCustom: マイカスタム版
 - \_\_Issue_*: 問題調査用
