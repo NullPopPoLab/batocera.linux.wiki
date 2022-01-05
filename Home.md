@@ -114,6 +114,7 @@ ERROR 404: Not Found.
 
 - BIOS関連
   - BIOS置き場をハードウェア毎に整理したい
+  - zip,7z対応とか
   - 本家想定と違うバージョンのBIOSでもチェック通せるようにしたい
 
 - windows
