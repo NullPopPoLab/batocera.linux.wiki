@@ -12,7 +12,7 @@
 
 - master: 元ソース追跡用 (だから単純にgit cloneだけでは公式WIPでしかないよ)
 - OfficialWIP*: 公式WIP相当 (サフィクスは日付)
-- MyCustom: マイカスタム版
+- NullPopPoCustom: マイカスタム版 (こっちが本題だよ)
 - \_\_Issue_*: 問題調査用
 - \_\_KB_*: ちょっとした情報提示用
 - \_\_Test_*: テスト用
@@ -24,6 +24,7 @@
 
 - _Bezelfree: 初期設定でベゼルoff
   - 現状、一度GAME SETTINGに入るまで反映されない模様
+    - プリセット品以外で遊ぶなら一度は入るはずだからまーいっか
 - _ConfigInitializer: 未設定時の規定値と初期設定値を区別
   - 初期設定後も未設定扱いされる問題の対策
   - EmulationStationのみ対応
