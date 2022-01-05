@@ -20,7 +20,7 @@
 ### テーマ別 
 
 ブランチ元と差分とる趣旨  
-(*) はMyCustom反映済  
+(*) はNullPopPoCustom反映済  
 
 - _Bezelfree(*): 初期設定でベゼルoff
   - 現状、一度GAME SETTINGに入るまで反映されない模様
