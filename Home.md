@@ -23,21 +23,17 @@
 (*) はNullPopPoCustom反映済  
 
 - _Bezelfree(*): 初期設定でベゼルoff
-  - 現状、一度GAME SETTINGに入るまで反映されない模様
-    - プリセット品以外で遊ぶなら一度は入るはずだからまーいっか
+  - 画面が狭くなる邪魔な機能だし、毎度手動で設定するのめんどい
 - _ConfigInitializer(*): 未設定時の規定値と初期設定値を区別
   - 初期設定後も未設定扱いされる問題の対策
-  - EmulationStationのみ対応
-- _CreateRetroarchInputsDirectory(*): RetroArchでコントローラ別設定が保存できない問題対策
+- _CreateRetroarchInputsDirectory(*): 不足ディレクトリ補完
+  - RetroArchでコントローラ別設定が保存できない問題対策
 - _For16Buttons(*): 16ボタン対応
   - せっかくMD,SS,N64とか対応してるんだから表面右にちゃんと6ボタン載ってるゲームコントローラ使いたい
-  - C,Z,Menuボタン追加
-    - RetroArchでアサイン対応
-      - picodriveで実際に使用可
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
 - _MaxPlayersRealistically(*): 最大プレイヤー数初期値をほどほどに抑える
+  - プレイヤー16人並列操作とかそんなゲームないわけで余計な処理削減あるのみ
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
-  - RetroArch: 6設定(ガーディアンヒーローズ想定)
 
 ### 放棄
 
@@ -45,13 +41,25 @@
 
 ## Changed
 
+- _Bezelfree
+  - configgen: 一旦ここでnoneに設定してみたけどDEFAULTに影響するみたいなので元に戻した
+  - emulationstation: global.bezel=none 初期設定
+  - 現状、一度GAME SETTINGに入るまで反映されない模様
+    - プリセット品以外で遊ぶなら一度は入るはずだからまーいっか
+- _ConfigInitializer
+  - emulationstation: SystemConf ロード後に未設定の初期設定を書き込む
+- _CreateRetroarchInputsDirectory
+  - retroarch: autoconf セーブ前に足りないディレクトリ補完
 - _For16Buttons
   - emulationstation: C,Z,Menu ボタン定義追加
-  - retroarch: C,Z,Menu,Opt ボタン定義追加(Optはretroarch単体での16ボタン対応の名残)
+  - picodrive: ストリートファイターIIとか違和感なく操作できるよ
+  - retroarch: C,Z,Menu,Opt ボタン定義追加(Optはretroarch単体での16ボタン対応の名残で、batoceraではHOTKEYで占有想定)
     - Opt要らないんだけど、ハードコードな箇所多くて外せない
     - 方向キー含めて16ボタン決め打ちになってたところ無理矢理20に増やしてる
       - input_driver.state は32bitに拡張
         - ただしアナログ入力値は16bitのまま+符号拡張
+- _MaxPlayersRealistically
+  - retroarch: 既定6で(ガーディアンヒーローズ想定)
 
 ## Problem
 
@@ -59,6 +67,10 @@
 
 batocera-emulationstation/resources/help/button_c.svg とか。  
 文字入れてるはずなのに枠しか出てこない理由がよくわかんない。  
+
+### 元ソースがgithubじゃないとこ
+
+どーせオープンソースだし自前でgithubに載せ直す予定だけど後回し
 
 ### 404の罠
 
