@@ -36,6 +36,8 @@
 - _MaxPlayersRealistically(*): 最大プレイヤー数初期値をほどほどに抑える
   - プレイヤー16人並列操作とかそんなゲームないわけで余計な処理削減あるのみ
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
+- _SortOutBIOS: BIOS置き場整理
+  - 機種毎にディレクトリ分け
 
 ## Changed
 
@@ -63,6 +65,9 @@
     - beetle-saturn,kronos,yabasanshiro: A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
 - _MaxPlayersRealistically
   - retroarch: 既定6で(ガーディアンヒーローズ想定)
+- _SortOutBIOS
+  - picodrive,genesisplusgx,genesisplusgx-wide: MCD用BIOSは bios/segacd/ に置く
+  - beetle-saturn,kronos,yabasanshiro: SS用BIOSは bios/saturn/ に置く
 
 ## Problem
 
@@ -117,7 +122,6 @@ ERROR 404: Not Found.
   - ROMゲームでもユーザディスク対応したい
 
 - BIOS関連
-  - BIOS置き場をハードウェア毎に整理したい
   - zip,7z対応とか
   - 本家想定と違うバージョンのBIOSでもチェック通せるようにしたい
 
