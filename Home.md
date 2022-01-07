@@ -59,12 +59,12 @@
     - 方向キー含めて16ボタン決め打ちになってたところ無理矢理20に増やしてる
       - input_driver.state は32bitに拡張
         - ただしアナログ入力値は16bitのまま+符号拡張
-  - MD系各種
+  - MD系コア各種
     - picodrive,genesisplusgx,genesisplusgx-wide: A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
     - genesisplusgx,genesisplusgx-wide: XE-1AP用アサイン
       - retroarchで何故か封印されてたA2,B2ボタンを蘇生
       - R1→A R2→B L1→C L2→D Z→E1 C→E2 X→A1 A→A2 を既定アサインとしてるけど、使ったことないから操作感とかよくわかんない
-  - SS系各種
+  - SS系コア各種
     - beetle-saturn,kronos,yabasanshiro: A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
 - _MaxPlayersRealistically
   - retroarch: 既定6で(ガーディアンヒーローズ想定)
