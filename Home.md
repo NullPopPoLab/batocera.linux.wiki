@@ -124,6 +124,7 @@ ERROR 404: Not Found.
 - BIOS関連
   - zip,7z対応とか
   - 本家想定と違うバージョンのBIOSでもチェック通せるようにしたい
+    - というか、emulationstationでのチェック自体が不正確で無意味説
 
 - windows
   - 複数の起動手段に対応したい
