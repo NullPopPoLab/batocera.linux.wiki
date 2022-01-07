@@ -37,10 +37,6 @@
   - プレイヤー16人並列操作とかそんなゲームないわけで余計な処理削減あるのみ
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
 
-### 放棄
-
-- Official32: 公式Batocera32相当 (ビルド通らなくなったので没)
-
 ## Changed
 
 - _Bezelfree
