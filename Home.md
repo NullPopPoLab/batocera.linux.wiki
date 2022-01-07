@@ -36,7 +36,7 @@
 - _MaxPlayersRealistically(*): 最大プレイヤー数初期値をほどほどに抑える
   - プレイヤー16人並列操作とかそんなゲームないわけで余計な処理削減あるのみ
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
-- _SortOutBIOS: BIOS置き場整理
+- _SortOutBIOS(*): BIOS置き場整理
   - 機種毎にディレクトリ分け
 
 ## Changed
