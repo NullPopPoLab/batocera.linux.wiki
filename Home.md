@@ -24,8 +24,9 @@
 
 - _Bezelfree(*): 初期設定でベゼルoff
   - 画面が狭くなる邪魔な機能だし、毎度手動で設定するのめんどい
-- _ConfigInitializer(*): 未設定時の規定値と初期設定値を区別
+- _ConfigInitializer: 未設定時の規定値と初期設定値を区別
   - 初期設定後も未設定扱いされる問題の対策
+  - 現状無用
 - _CreateRetroarchInputsDirectory(*): 不足ディレクトリ補完
   - RetroArchでコントローラ別設定が保存できない問題対策
 - _For16Buttons(*): 16ボタン対応
@@ -42,10 +43,7 @@
 ## Changed
 
 - _Bezelfree
-  - configgen: 一旦ここでnoneに設定してみたけどDEFAULTに影響するみたいなので元に戻した
-  - emulationstation: global.bezel=none 初期設定
-  - 現状、一度GAME SETTINGに入るまで反映されない模様
-    - プリセット品以外で遊ぶなら一度は入るはずだからまーいっか
+  - core: batocera.conf 初期設定のみ
 - _ConfigInitializer
   - emulationstation: SystemConf ロード後に未設定の初期設定を書き込む
 - _CreateRetroarchInputsDirectory
