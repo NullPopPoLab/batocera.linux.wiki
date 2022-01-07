@@ -51,13 +51,21 @@
 - _CreateRetroarchInputsDirectory
   - retroarch: autoconf セーブ前に足りないディレクトリ補完
 - _For16Buttons
-  - emulationstation: C,Z,Menu ボタン定義追加
-  - picodrive: ストリートファイターIIとか違和感なく操作できるよ
+  - emulationstation
+    - C,Zボタン追加 右からA→B→C X→Y→Zな想定
+    - Menuボタン追加 一部コアでL2ボタンとごっちゃになってるの嫌なので独立定義想定
   - retroarch: C,Z,Menu,Opt ボタン定義追加(Optはretroarch単体での16ボタン対応の名残で、batoceraではHOTKEYで占有想定)
     - Opt要らないんだけど、ハードコードな箇所多くて外せない
     - 方向キー含めて16ボタン決め打ちになってたところ無理矢理20に増やしてる
       - input_driver.state は32bitに拡張
         - ただしアナログ入力値は16bitのまま+符号拡張
+  - MD系各種
+    - picodrive,genesisplusgx,genesisplusgx-wide: A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
+    - genesisplusgx,genesisplusgx-wide: XE-1AP用アサイン
+      - retroarchで何故か封印されてたA2,B2ボタンを蘇生
+      - R1→A R2→B L1→C L2→D Z→E1 C→E2 X→A1 A→A2 を既定アサインとしてるけど、使ったことないから操作感とかよくわかんない
+  - SS系各種
+    - beetle-saturn,kronos,yabasanshiro: A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
 - _MaxPlayersRealistically
   - retroarch: 既定6で(ガーディアンヒーローズ想定)
 
@@ -83,8 +91,6 @@ ERROR 404: Not Found.
 ## ToDo 
 
 - 16ボタン対応
-  - MDでは A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
-  - SSでは A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
   - N64では A→C右 B→C下 C→A X→C上 Y→C左 Z→B L1→L R1→R R2→Z を既定アサインとする
   - FC,GB,GBAでは A→A B→B を既定アサインとする
   - SMS,GGもFC同様のアサインで
