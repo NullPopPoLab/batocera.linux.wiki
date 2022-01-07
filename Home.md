@@ -11,7 +11,8 @@
 ## Branches
 
 - master: 元ソース追跡用 (だから単純にgit cloneだけでは公式WIPでしかないよ)
-- OfficialWIP*: 公式WIP相当 (サフィクスは日付)
+- BatoceraWIP*: 公式WIP相当 (サフィクスは日付)
+  - BatoceraWIP*Patching: 公式patch適用済状態
 - NullPopPoCustom: マイカスタム版 (こっちが本題だよ)
 - \_\_Issue_*: 問題調査用
 - \_\_KB_*: ちょっとした情報提示用
