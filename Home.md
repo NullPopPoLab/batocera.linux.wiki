@@ -61,6 +61,9 @@
     - genesisplusgx,genesisplusgx-wide: XE-1AP用アサイン
       - retroarchで何故か封印されてたA2,B2ボタンを蘇生
       - R1→A R2→B L1→C L2→D Z→E1 C→E2 X→A1 A→A2 を既定アサインとしてるけど、使ったことないから操作感とかよくわかんない
+  - N64系コア各種
+    - mupen64plus-next,parallel_n64: C→A Z→B B→C下 Y→C左 A→C右 X→C上 L→L R→R L2→Z R2→R を既定アサインとする
+      - Rボタンが多重定義されているのはアナログ+ZR操作系とディジタル+LR操作系で使い分けるため
   - SS系コア各種
     - beetle-saturn,kronos,yabasanshiro: A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
 - _MaxPlayersRealistically
