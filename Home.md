@@ -56,6 +56,8 @@
     - 方向キー含めて16ボタン決め打ちになってたところ無理矢理20に増やしてる
       - input_driver.state は32bitに拡張
         - ただしアナログ入力値は16bitのまま+符号拡張
+  - 3DO系コア
+    - opera: A→C B→B C→A SELECT→X START→P L1→L R1→R を既定アサインとする
   - MD系コア各種
     - blastem,picodrive,genesisplusgx,genesisplusgx-wide: A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
     - genesisplusgx,genesisplusgx-wide: XE-1AP用アサイン
