@@ -38,6 +38,7 @@
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
 - _SortOutBIOS(*): BIOS置き場整理
   - ごちゃついたBIOSファイル群を機種毎にディレクトリ分け
+- _UnifyNDSControlling(*): NDSコアのボタンアサイン統一
 
 ## Changed
 
@@ -88,6 +89,8 @@
   - SFC系BIOSは bios/snes/ に置く
     - 類推対応で動作確認してない(未所持)
   - SS系BIOSは bios/saturn/ に置く
+- _UnifyNDSControlling(*)
+  - desmume: ボタンアサインをmelondsに合わせる
 
 ## Problem
 
@@ -107,7 +110,6 @@ ERROR 404: Not Found.
 ## ToDo 
 
 - NDS系
-  - コア間でまちまちな L2/R2/L3/R3 の操作を統一
   - アナログスティックでのタッチパネル操作スピード調整
 
 - メニュー類再編
