@@ -57,7 +57,7 @@
       - input_driver.state は32bitに拡張
         - ただしアナログ入力値は16bitのまま+符号拡張
   - MD系コア各種
-    - picodrive,genesisplusgx,genesisplusgx-wide: A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
+    - blastem,picodrive,genesisplusgx,genesisplusgx-wide: A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
     - genesisplusgx,genesisplusgx-wide: XE-1AP用アサイン
       - retroarchで何故か封印されてたA2,B2ボタンを蘇生
       - R1→A R2→B L1→C L2→D Z→E1 C→E2 X→A1 A→A2 を既定アサインとしてるけど、使ったことないから操作感とかよくわかんない
@@ -69,8 +69,16 @@
 - _MaxPlayersRealistically
   - retroarch: 既定6で(ガーディアンヒーローズ想定)
 - _SortOutBIOS
-  - picodrive,genesisplusgx,genesisplusgx-wide: MCD用BIOSは bios/segacd/ に置く
-  - beetle-saturn,kronos,yabasanshiro: SS用BIOSは bios/saturn/ に置く
+  - DC系BIOSは bios/dreamcast/ に置く
+  - FC系BIOSは bios/nes/ に置く
+  - GB,GBA系BIOSは bios/gbx/ に置く
+  - MCD系BIOSは bios/segacd/ に置く
+  - NDS系BIOSは bios/nds/ に置く
+  - PS1系BIOSは bios/psx/ に置く
+  - PS2系BIOSは bios/ps2/ に置く
+  - PS3系BIOSは bios/ps3/ に置く
+  - SFC系BIOSは bios/snes/ に置く
+  - SS系BIOSは bios/saturn/ に置く
 
 ## Problem
 
@@ -78,10 +86,6 @@
 
 batocera-emulationstation/resources/help/button_c.svg とか。  
 文字入れてるはずなのに枠しか出てこない理由がよくわかんない。  
-
-### 元ソースがgithubじゃないとこ
-
-どーせオープンソースだし自前でgithubに載せ直す予定だけど後回し
 
 ### 404の罠
 
