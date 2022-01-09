@@ -69,6 +69,7 @@
 - _MaxPlayersRealistically
   - retroarch: 既定6で(ガーディアンヒーローズ想定)
 - _SortOutBIOS
+  - 3DO系BIOSは bios/3do/ に置く
   - DC系BIOSは bios/dreamcast/ に置く
     - 現状、実際に読んでるコアなさげ
   - FC系BIOSは bios/nes/ に置く
@@ -77,6 +78,7 @@
   - MCD系BIOSは bios/segacd/ に置く
   - NDS系BIOSは bios/nds/ に置く
     - 類推対応で動作確認してない(なくても動作可)
+  - PCE系BIOSは bios/pcengine/ に置く
   - PS1系BIOSは bios/psx/ に置く
   - PS2系BIOSは bios/ps2/ に置く
   - PS3系BIOSは bios/ps3/ に置く
