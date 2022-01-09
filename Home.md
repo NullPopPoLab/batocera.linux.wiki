@@ -70,14 +70,19 @@
   - retroarch: 既定6で(ガーディアンヒーローズ想定)
 - _SortOutBIOS
   - DC系BIOSは bios/dreamcast/ に置く
+    - 現状、実際に読んでるコアなさげ
   - FC系BIOSは bios/nes/ に置く
   - GB,GBA系BIOSは bios/gbx/ に置く
+    - 類推対応のため動作確認してない(なくても動作可)
   - MCD系BIOSは bios/segacd/ に置く
   - NDS系BIOSは bios/nds/ に置く
+    - 類推対応のため動作確認してない(なくても動作可)
   - PS1系BIOSは bios/psx/ に置く
   - PS2系BIOSは bios/ps2/ に置く
   - PS3系BIOSは bios/ps3/ に置く
+    - 類推対応のため動作確認してない(未所持)
   - SFC系BIOSは bios/snes/ に置く
+    - 類推対応のため動作確認してない(未所持)
   - SS系BIOSは bios/saturn/ に置く
 
 ## Problem
