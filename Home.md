@@ -36,6 +36,8 @@
 - _MaxPlayersRealistically(*): 最大プレイヤー数初期値をほどほどに抑える
   - プレイヤー16人並列操作とかそんなゲームないわけで余計な処理削減あるのみ
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
+- _RealAspectRatio(*): 実機に忠実な画面縦横比とする
+  - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
 - _RedefineWSControlling(*): WS実機のボタン位置関係を考慮したアサイン変更
   - これは16ボタン化するまでもないので別対応
 - _SortOutBIOS(*): BIOS置き場整理
@@ -76,6 +78,8 @@
     - beetle-saturn,kronos,yabasanshiro: A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
 - _MaxPlayersRealistically
   - retroarch: 既定6で(ガーディアンヒーローズ想定)
+- _RealAspectRatio
+  - core: batocera.conf 初期設定のみ
 - _RedefineWSControlling
   - beetle-wswan: 横持ちでは 上→X1 右→X2 下→X3 左→X4 R2→Y1 R1→Y2 L1→Y3 L2→Y4 A→A B→B を既定アサインとする
   - beetle-wswan: 縦持ちでは Y→X1 X→X2 A→X3 B→X4 左→Y1 上→Y2 右→Y3 下→Y4 R2→A R1→B を既定アサインとする
