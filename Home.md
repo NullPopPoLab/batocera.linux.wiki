@@ -37,6 +37,7 @@
   - プレイヤー16人並列操作とかそんなゲームないわけで余計な処理削減あるのみ
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
 - _RedefineWSControlling(*): WS実機のボタン位置関係を考慮したアサイン変更
+  - これは16ボタン化するまでもないので別対応
 - _SortOutBIOS(*): BIOS置き場整理
   - ごちゃついたBIOSファイル群を機種毎にディレクトリ分け
 - _UnifyNDSControlling(*): NDSコアのボタンアサイン統一
@@ -73,9 +74,8 @@
 - _MaxPlayersRealistically
   - retroarch: 既定6で(ガーディアンヒーローズ想定)
 - _RedefineWSControlling
-  - これは16ボタン化するまでもないので別対応
-  - 横持ちでは 上→X1 右→X2 下→X3 左→X4 R2→Y1 R1→Y2 L1→Y3 L2→Y4 A→A B→B を既定アサインとする
-  - 縦持ちでは Y→X1 X→X2 A→X3 B→X4 左→Y1 上→Y2 右→Y3 下→Y4 R2→A R1→B を既定アサインとする
+  - beetle-wswan: 横持ちでは 上→X1 右→X2 下→X3 左→X4 R2→Y1 R1→Y2 L1→Y3 L2→Y4 A→A B→B を既定アサインとする
+  - beetle-wswan: 縦持ちでは Y→X1 X→X2 A→X3 B→X4 左→Y1 上→Y2 右→Y3 下→Y4 R2→A R1→B を既定アサインとする
 - _SortOutBIOS
   - 3DO系BIOSは bios/3do/ に置く
   - DC系BIOSは bios/dreamcast/ に置く
