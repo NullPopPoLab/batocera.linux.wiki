@@ -69,6 +69,9 @@
   - N64系コア各種
     - mupen64plus-next,parallel_n64: C→A Z→B B→C下 Y→C左 A→C右 X→C上 L→L R→R L2→Z R2→R を既定アサインとする
       - Rボタンが多重定義されているのはアナログ+ZR操作系とディジタル+LR操作系で使い分けるため
+  - PCE系コア各種
+    - pce,pce-fast: A→I B→II C→III X→VI Y→V Z→IV を既定アサインとする
+    - pce,pce-fast: 2ボタン/6ボタン切り替えはMenuボタンを既定アサインとする
   - SS系コア各種
     - beetle-saturn,kronos,yabasanshiro: A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
 - _MaxPlayersRealistically
@@ -130,6 +133,9 @@ ERROR 404: Not Found.
 - ペリフェラル入出力をコアから分離
   - zip,7z,chd,m3uなど各コア内から切り離して共通機能化
   - というかROMイメージ渡すインタフェイスから共通化要る
+
+- 根本的なレイテンシ対策
+  - 描画,入力フレームをバッファ化してサウンドに合わせて調整
 
 - PC系のディスク関連
   - FDD2基に対するディスク交換に完全対応したい
