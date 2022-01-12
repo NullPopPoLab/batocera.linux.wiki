@@ -30,6 +30,7 @@
   - 現状無用
 - _CreateRetroarchInputsDirectory(*): 不足ディレクトリ補完
   - RetroArchでコントローラ別設定が保存できない問題対策
+- _EditGenres(*): ジャンル再編
 - _For16Buttons(*): 16ボタン対応
   - せっかくMD,SS,N64とか対応してるんだから表面右にちゃんと6ボタン載ってるゲームコントローラ使いたい
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
@@ -52,6 +53,11 @@
   - emulationstation: SystemConf ロード後に未設定の初期設定を書き込む
 - _CreateRetroarchInputsDirectory
   - retroarch: autoconf セーブ前に足りないディレクトリ補完
+- _EditGenres
+  - 日本語ジャンル名対応
+  - 階層関係怪しげなやつ勝手に修正 (互換性なしというか無理)
+  - 英語名が定義されてないやつ勝手に補完 (互換性ないけどこれ自体不具合なので)
+  - [勝手にジャンル追加](https://github.com/NullPopPoLab/batocera.linux/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%AB)
 - _For16Buttons
   - emulationstation
     - C,Zボタン追加 右からA→B→C X→Y→Zな想定
@@ -71,11 +77,14 @@
   - N64系コア各種
     - mupen64plus-next,parallel_n64: C→A Z→B B→C下 Y→C左 A→C右 X→C上 L→L R→R L2→Z R2→R を既定アサインとする
       - Rボタンが多重定義されているのはアナログ+ZR操作系とディジタル+LR操作系で使い分けるため
+    - 非retroarchのmupen64系も同様だが、多重定義不可なので R2→R なし
   - PCE系コア各種
     - pce,pce-fast: A→I B→II C→III X→VI Y→V Z→IV を既定アサインとする
     - pce,pce-fast: 2ボタン/6ボタン切り替えはMenuボタンを既定アサインとする
   - SS系コア各種
     - beetle-saturn,kronos,yabasanshiro: A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
+  - VB系コア各種
+    - vb: A→R右 B→R下 C→A X→R上 Y→R左 Z→B を既定アサインとする
 - _MaxPlayersRealistically
   - retroarch: 既定6で(ガーディアンヒーローズ想定)
 - _RealAspectRatio
