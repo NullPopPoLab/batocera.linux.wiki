@@ -32,6 +32,7 @@
   - RetroArchでコントローラ別設定が保存できない問題対策
 - _EditCoreList(*): コア再編
 - _EditGenres(*): ジャンル再編
+- _EditHotKeys(*): ホットキー再編
 - _For16Buttons(*): 16ボタン対応
   - せっかくMD,SS,N64とか対応してるんだから表面右にちゃんと6ボタン載ってるゲームコントローラ使いたい
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
@@ -61,6 +62,13 @@
   - 階層関係怪しげなやつ勝手に修正 (互換性なしというか無理)
   - 英語名が定義されてないやつ勝手に補完 (互換性ないけどこれ自体不具合なので)
   - [勝手にジャンル追加](https://github.com/NullPopPoLab/batocera.linux/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%AB)
+- _EditHotKeys
+  - AI Service,Shaderいらんぬ
+  - Aは暴発しやすいので Menu→Reset に変更
+  - LRはディスクコントロール用に空けとく
+  - R3→Screenshot に変更
+  - B→Pause A→Frameadvance Z→Grab Mouse L3→Record 設定
+
 - _For16Buttons
   - emulationstation
     - C,Zボタン追加 右からA→B→C X→Y→Zな想定
@@ -141,10 +149,6 @@ ERROR 404: Not Found.
   - アナログスティックでのタッチパネル操作スピード調整
 
 - ホットキー再編
-  - AI Service,Shaderいらんぬ
-  - Aは暴発しやすいので Menu→Reset に変更
-  - LRはディスクコントロール用に空けときたいので R3→Screenshotに変更
-  - B→Pause A→Frameadvance L3→Record 既定で
   - 2FDD機は R1でもう片方のEjectに対応したい
 
 - メニュー類再編
