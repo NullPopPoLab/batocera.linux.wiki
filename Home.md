@@ -30,6 +30,7 @@
   - 現状無用
 - _CreateRetroarchInputsDirectory(*): 不足ディレクトリ補完
   - RetroArchでコントローラ別設定が保存できない問題対策
+- _EditCoreList(*): コア再編
 - _EditGenres(*): ジャンル再編
 - _For16Buttons(*): 16ボタン対応
   - せっかくMD,SS,N64とか対応してるんだから表面右にちゃんと6ボタン載ってるゲームコントローラ使いたい
@@ -53,6 +54,8 @@
   - emulationstation: SystemConf ロード後に未設定の初期設定を書き込む
 - _CreateRetroarchInputsDirectory
   - retroarch: autoconf セーブ前に足りないディレクトリ補完
+- _EditCoreList
+  - n64既定コアを libretro/mupen64plus-next に変更
 - _EditGenres
   - 日本語ジャンル名対応
   - 階層関係怪しげなやつ勝手に修正 (互換性なしというか無理)
@@ -67,6 +70,7 @@
     - 方向キー含めて16ボタン決め打ちになってたところ無理矢理20に増やしてる
       - input_driver.state は32bitに拡張
         - ただしアナログ入力値は16bitのまま+符号拡張
+        - このためNetPlayは互換性なし
   - 3DO系コア
     - opera: A→C B→B C→A SELECT→X START→P L1→L R1→R を既定アサインとする
   - MD系コア各種
@@ -135,6 +139,13 @@ ERROR 404: Not Found.
 
 - NDS系
   - アナログスティックでのタッチパネル操作スピード調整
+
+- ホットキー再編
+  - AI Service,Shaderいらんぬ
+  - Aは暴発しやすいので Menu→Reset に変更
+  - LRはディスクコントロール用に空けときたいので R3→Screenshotに変更
+  - B→Pause A→Frameadvance L3→Record 既定で
+  - 2FDD機は R1でもう片方のEjectに対応したい
 
 - メニュー類再編
   - よく使うものを最上方または最下方に集めたい
