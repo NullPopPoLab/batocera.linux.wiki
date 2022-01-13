@@ -92,21 +92,21 @@
         - このためNetPlayは互換性なし
   - 3DO系コア
     - opera: A→C B→B C→A SELECT→X START→P L1→L R1→R を既定アサインとする
-  - MD系コア各種
+  - MD系コア
     - blastem,picodrive,genesisplusgx,genesisplusgx-wide: A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
     - genesisplusgx,genesisplusgx-wide: XE-1AP用アサイン
       - retroarchで何故か封印されてたA2,B2ボタンを蘇生
       - R1→A R2→B L1→C L2→D Z→E1 C→E2 X→A1 A→A2 を既定アサインとしてるけど、使ったことないから操作感とかよくわかんない
-  - N64系コア各種
+  - N64系コア
     - mupen64plus-next,parallel_n64: C→A Z→B B→C下 Y→C左 A→C右 X→C上 L→L R→R L2→Z R2→R を既定アサインとする
       - Rボタンが多重定義されているのはアナログ+ZR操作系とディジタル+LR操作系で使い分けるため
     - 非retroarchのmupen64系も同様だが、多重定義不可なので R2→R なし
-  - PCE系コア各種
+  - PCE系コア
     - pce,pce-fast: A→I B→II C→III X→VI Y→V Z→IV を既定アサインとする
     - pce,pce-fast: 2ボタン/6ボタン切り替えはMenuボタンを既定アサインとする
-  - SS系コア各種
+  - SS系コア
     - beetle-saturn,kronos,yabasanshiro: A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
-  - VB系コア各種
+  - VB系コア
     - vb: A→R右 B→R下 C→A X→R上 Y→R左 Z→B を既定アサインとする
 - _MaxPlayersRealistically
   - retroarch: 既定6で(ガーディアンヒーローズ想定)
