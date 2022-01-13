@@ -31,6 +31,7 @@
 - _EditGenres(*): ジャンル再編
 - _EditHotKeys(*): ホットキー再編
 - _EditMenu(*): メニュー再編
+  - よく使うものを最上部または最下部にまとめる方針で
 - _For16Buttons(*): 16ボタン対応
   - せっかくMD,SS,N64とか対応してるんだから表面右にちゃんと6ボタン載ってるゲームコントローラ使いたい
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
@@ -73,7 +74,6 @@
   - R3→Screenshot に変更
   - B→Pause C→Frameadvance Z→Grab Mouse L3→Recording 設定
 - _EditMenu
-  - よく使うものを最上部または最下部にまとめる方針で
   - retroarch:
     - QuickMenu:
       - Control,Cheat は State系の次あたり
