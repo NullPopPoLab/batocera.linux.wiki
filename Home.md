@@ -76,9 +76,12 @@
 - _EditMenu
   - retroarch:
     - QuickMenu:
-      - Control,Cheat は State系の次あたり
+      - Cheat は State系の前
+      - Control は State系の次
       - その次に Screenshot,Recordingをもってくる
       - 最下方は Override,DiscControl,Restart,Close,Info とする
+    - QuickManu/Controls:
+      - Remap Save/Load は最下方
 - _For16Buttons
   - emulationstation:
     - C,Zボタン追加 右からA→B→C X→Y→Zな想定
