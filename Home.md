@@ -14,9 +14,6 @@
 - BatoceraWIP*: 公式WIP相当 (サフィクスは日付)
   - BatoceraWIP*Patching: 公式patch適用済状態
 - NullPopPoCustom: マイカスタム版 (こっちが本題だよ)
-- \_\_Issue_*: 問題調査用
-- \_\_KB_*: ちょっとした情報提示用
-- \_\_Test_*: テスト用
 
 ### テーマ別 
 
@@ -48,6 +45,10 @@
   - ごちゃついたBIOSファイル群を機種毎にディレクトリ分け
 - _TimezoneBeUTC(*): タイムゾーンはUTCにしようｚ
 - _UnifyNDSControlling(*): NDSコアのボタンアサイン統一
+
+- \_\_Issue_*: 問題調査用
+- \_\_KB_*: ちょっとした情報提示用
+- \_\_Test_*: テスト用
 
 ## Changed
 
