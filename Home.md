@@ -10,7 +10,7 @@
 
 ## Branches
 
-- master: 元ソース追跡用 (だから単純にgit cloneだけでは公式WIPでしかないよ)
+- master: 公式ソース追跡用 (だから単純にgit cloneだけでは公式WIPでしかないよ)
 - BatoceraWIP*: 公式WIP相当 (サフィクスは日付)
   - BatoceraWIP*Patching: 公式patch適用済状態
 - NullPopPoCustom: マイカスタム版 (こっちが本題だよ)
