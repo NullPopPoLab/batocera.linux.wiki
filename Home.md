@@ -72,8 +72,7 @@
   - LRはディスクコントロール用に空けとく
   - A→Menu に変更
   - R3→Screenshot に変更
-  - B→Pause C→Frameadvance Z→Grab Mouse L3→Recording 設定
-    - …したつもりだが、 Pause,Grab Mouse,Recording が反映されてなさげ
+  - B→Pause Toggle C→Frameadvance Z→Grab Mouse Toggle L3→Recording Toggle 設定
 - _EditMenu
   - retroarch:
     - QuickMenu:
