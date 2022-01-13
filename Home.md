@@ -86,9 +86,9 @@
   - retroarch: C,Z,Menu,Opt ボタン定義追加(Optはretroarch単体での16ボタン対応の名残で、batoceraではHOTKEYで占有想定)
     - Opt要らないんだけど、ハードコードな箇所多くて外せない
     - 方向キー含めて16ボタン決め打ちになってたところ無理矢理20に増やしてる
-      - input_driver.state は32bitに拡張
-        - ただしアナログ入力値は16bitのまま+符号拡張
-        - このためNetPlayなんかは公式と互換性なし
+    - input_driver.state は32bitに拡張
+      - ただしアナログ入力値は16bitのまま+符号拡張
+      - このためNetPlayなんかは公式と互換性なし
   - 3DO系コア
     - opera: A→C B→B C→A SELECT→X START→P L1→L R1→R を既定アサインとする
   - MD系コア
