@@ -45,6 +45,7 @@
   - これは16ボタン化するまでもないので別対応
 - _SortOutBIOS(*): BIOS置き場整理
   - ごちゃついたBIOSファイル群を機種毎にディレクトリ分け
+- _TimezoneBeUTC(*): タイムゾーンはUTCにしようｚ
 - _UnifyNDSControlling(*): NDSコアのボタンアサイン統一
 
 ## Changed
@@ -66,9 +67,9 @@
   - AI Service,Shaderいらんぬ
   - Aは暴発しやすいので Menu→Reset に変更
   - LRはディスクコントロール用に空けとく
+  - A→Menu に変更
   - R3→Screenshot に変更
-  - B→Pause A→Frameadvance Z→Grab Mouse L3→Record 設定
-
+  - B→Pause C→Frameadvance Z→Grab Mouse L3→Recording 設定
 - _For16Buttons
   - emulationstation
     - C,Zボタン追加 右からA→B→C X→Y→Zな想定
@@ -122,7 +123,9 @@
   - SFC系BIOSは bios/snes/ に置く
     - 類推対応で動作確認してない(未所持)
   - SS系BIOSは bios/saturn/ に置く
-- _UnifyNDSControlling(*)
+- _TimezoneBeUTC
+  - core: batocera.conf 初期設定のみ
+- _UnifyNDSControlling
   - desmume: ボタンアサインをmelondsに合わせる
 
 ## Problem
