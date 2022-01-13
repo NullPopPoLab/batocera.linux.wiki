@@ -73,6 +73,7 @@
   - A→Menu に変更
   - R3→Screenshot に変更
   - B→Pause C→Frameadvance Z→Grab Mouse L3→Recording 設定
+    - …したつもりだが、 Pause,Grab Mouse,Recording が反映されてなさげ
 - _EditMenu
   - retroarch:
     - QuickMenu:
