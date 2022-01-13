@@ -33,6 +33,7 @@
 - _EditCoreList(*): コア再編
 - _EditGenres(*): ジャンル再編
 - _EditHotKeys(*): ホットキー再編
+- _EditMenu(*): メニュー再編
 - _For16Buttons(*): 16ボタン対応
   - せっかくMD,SS,N64とか対応してるんだから表面右にちゃんと6ボタン載ってるゲームコントローラ使いたい
   - 設定反映のためビルド前に output/\*/build/batocera-configgen-\* 要削除
@@ -70,8 +71,15 @@
   - A→Menu に変更
   - R3→Screenshot に変更
   - B→Pause C→Frameadvance Z→Grab Mouse L3→Recording 設定
+- _EditMenu
+  - よく使うものを最上部または最下部にまとめる方針で
+  - retroarch:
+    - QuickMenu:
+      - Control,Cheat は State系の次あたり
+      - その次に Screenshot,Recordingをもってくる
+      - 最下方は Override,DiscControl,Restart,Close,Info とする
 - _For16Buttons
-  - emulationstation
+  - emulationstation:
     - C,Zボタン追加 右からA→B→C X→Y→Zな想定
     - Menuボタン追加 一部コアでL2ボタンとごっちゃになってるの嫌なので独立定義想定
   - retroarch: C,Z,Menu,Opt ボタン定義追加(Optはretroarch単体での16ボタン対応の名残で、batoceraではHOTKEYで占有想定)
