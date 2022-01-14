@@ -77,6 +77,8 @@
   - R3→Screenshot に変更
   - B→Pause Toggle C→Frameadvance Z→Grab Mouse Toggle L3→Recording Toggle 設定
 - _EditMenu
+  - emulationstation:
+    - KODIはQUITの前にどかす
   - retroarch:
     - QuickMenu:
       - Cheat は State系の前
