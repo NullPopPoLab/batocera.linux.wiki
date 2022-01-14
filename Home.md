@@ -1,7 +1,8 @@
 # Batocera Linux NullPopPo Custom
 
-[Batocera Linux](https://batocera.org/) の個人的不満箇所を改善するのが目的。  
+[Batocera Linux](https://batocera.org/) の個人的不満箇所を改善して理想形を追求するのが目的。  
 あくまで個人的ということで、リリースとか本家にプルリクとかしないよ。  
+(差分とりやすいブランチ構成にしてるので、各自で欲しいとこだけもってくのもあり)  
 
 自前でビルドしたい人は
 [先人の獣道](https://github.com/NullPopPoLab/batocera.linux/wiki/%E8%87%AA%E5%89%8D%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)
