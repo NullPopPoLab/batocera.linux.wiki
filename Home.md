@@ -14,6 +14,7 @@
 - BatoceraWIP*: 公式WIP相当 (サフィクスは日付)
   - BatoceraWIP*Patching: 公式patch適用済状態
 - NullPopPoCustom: マイカスタム版 (こっちが本題だよ)
+  - さらに、一区切りついたところで日付でサフィクス付けてタグ打ち
 
 ### テーマ別 
 
@@ -52,6 +53,8 @@
 - \_\_Test_*: テスト用
 
 ## Changed
+
+### Tag: NullPopPoCustom220114
 
 - _Bezelfree
   - core: batocera.conf 初期設定のみ
@@ -141,6 +144,11 @@
   - desmume: ボタンアサインをmelondsに合わせる
 
 ## Problem
+
+### ハングアップ箇所
+
+- MetaDataのDescriptionに何か記入されている状態でDescription編集に入ると100%発生
+  - こんなとこいぢった覚えないけど
 
 ### 追加ボタンアイコン
 
