@@ -78,7 +78,7 @@
   - B→Pause Toggle C→Frameadvance Z→Grab Mouse Toggle L3→Recording Toggle 設定
 - _EditMenu
   - emulationstation:
-    - KODIはQUITの前にどかす
+    - Main MenuのKODIはQUITの前にどかす
   - retroarch:
     - QuickMenu:
       - Cheat は State系の前
