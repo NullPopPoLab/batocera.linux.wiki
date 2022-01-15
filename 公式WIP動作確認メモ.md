@@ -9,3 +9,5 @@
   - ここから再派生予定
 - BatoceraWIP211216: OK
   - NullPopPoCustom220114 派生元
+- Batocera32: NG
+  - ビルド不能になったため放棄
