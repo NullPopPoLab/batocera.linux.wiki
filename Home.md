@@ -22,6 +22,7 @@
 ### テーマ別 
 
 ブランチ元と差分とる趣旨  
+詳細は[変更箇所](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%A4%89%E6%9B%B4%E7%AE%87%E6%89%80)で  
 (*) はNullPopPoCustom反映済  
 
 - _Bezelfree(*): 初期設定でベゼルoff
@@ -60,99 +61,6 @@
 - \_\_Issue_*: 問題調査用
 - \_\_KB_*: ちょっとした情報提示用
 - \_\_Test_*: テスト用
-
-## Changed
-
-### Tag: NullPopPoCustom220114
-
-- _Bezelfree
-  - core: batocera.conf 初期設定のみ
-- _ConfigInitializer
-  - emulationstation: SystemConf ロード後に未設定の初期設定を書き込む
-- _CreateRetroarchInputsDirectory
-  - retroarch: autoconf セーブ前に足りないディレクトリ補完
-- _EditCoreList
-  - n64既定コアを libretro/mupen64plus-next に変更
-- _EditGenres
-  - 日本語ジャンル名対応
-  - 階層関係怪しげなやつ勝手に修正 (互換性なしというか無理)
-  - 英語名が定義されてないやつ勝手に補完 (互換性ないけどこれ自体不具合なので)
-  - [勝手にジャンル追加](https://github.com/NullPopPoLab/batocera.linux/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%AB)
-- _EditHotKeys
-  - AI Service,Shaderいらんぬ
-  - Aは暴発しやすいので Menu→Reset に変更
-  - LRはディスクコントロール用に空けとく
-  - A→Menu に変更
-  - R3→Screenshot に変更
-  - B→Pause Toggle C→Frameadvance Z→Grab Mouse Toggle L3→Recording Toggle 設定
-- _EditMenu
-  - emulationstation:
-    - Main MenuのKODIはQUITの前にどかす
-  - retroarch:
-    - QuickMenu:
-      - Cheat は State系の前
-      - Control は State系の次
-      - その次に Screenshot,Recordingをもってくる
-      - 最下方は Override,DiscControl,Restart,Close,Info とする
-    - QuickManu/Controls:
-      - Remap Save/Load は最下方
-- _For16Buttons
-  - emulationstation:
-    - C,Zボタン追加 右からA→B→C X→Y→Zな想定
-    - Menuボタン追加 一部コアでL2ボタンとごっちゃになってるの嫌なので独立定義想定
-  - retroarch: C,Z,Menu,Opt ボタン定義追加(Optはretroarch単体での16ボタン対応の名残で、batoceraではHOTKEYで占有想定)
-    - Opt要らないんだけど、ハードコードな箇所多くて外せない
-    - 方向キー含めて16ボタン決め打ちになってたところ無理矢理20に増やしてる
-    - input_driver.state は32bitに拡張
-      - ただしアナログ入力値は16bitのまま+符号拡張
-      - このためNetPlayなんかは公式と互換性なし
-  - 3DO系コア
-    - opera: A→C B→B C→A SELECT→X START→P L1→L R1→R を既定アサインとする
-  - MD系コア
-    - blastem,picodrive,genesisplusgx,genesisplusgx-wide: A→C B→B C→A X→Z Y→Y Z→X R1→MODE を既定アサインとする
-    - genesisplusgx,genesisplusgx-wide: XE-1AP用アサイン
-      - retroarchで何故か封印されてたA2,B2ボタンを蘇生
-      - R1→A R2→B L1→C L2→D Z→E1 C→E2 X→A1 A→A2 を既定アサインとしてるけど、使ったことないから操作感とかよくわかんない
-  - N64系コア
-    - mupen64plus-next,parallel_n64: C→A Z→B B→C下 Y→C左 A→C右 X→C上 L→L R→R L2→Z R2→R を既定アサインとする
-      - Rボタンが多重定義されているのはアナログ+ZR操作系とディジタル+LR操作系で使い分けるため
-    - 非retroarchのmupen64系も同様だが、多重定義不可なので R2→R なし
-  - PCE系コア
-    - pce,pce-fast: A→I B→II C→III X→VI Y→V Z→IV を既定アサインとする
-    - pce,pce-fast: 2ボタン/6ボタン切り替えはMenuボタンを既定アサインとする
-  - SS系コア
-    - beetle-saturn,kronos,yabasanshiro: A→C B→B C→A X→Z Y→Y Z→X L1→L R1→R を既定アサインとする
-  - VB系コア
-    - vb: A→R右 B→R下 C→A X→R上 Y→R左 Z→B を既定アサインとする
-- _MaxPlayersRealistically
-  - retroarch: 既定6で(ガーディアンヒーローズ想定)
-- _RealAspectRatio
-  - core: batocera.conf 初期設定のみ
-- _RedefineWSControlling
-  - beetle-wswan: 横持ちでは 上→X1 右→X2 下→X3 左→X4 R2→Y1 R1→Y2 L1→Y3 L2→Y4 A→A B→B を既定アサインとする
-  - beetle-wswan: 縦持ちでは Y→X1 X→X2 A→X3 B→X4 左→Y1 上→Y2 右→Y3 下→Y4 R2→A R1→B を既定アサインとする
-- _SortOutBIOS
-  - 3DO系BIOSは bios/3do/ に置く
-  - DC系BIOSは bios/dreamcast/ に置く
-    - 現状、実際に読んでるコアなさげ
-  - FC系BIOSは bios/nes/ に置く
-  - GB,GBA系BIOSは bios/gbx/ に置く
-    - 類推対応で動作確認してない(なくても動作可)
-  - MCD系BIOSは bios/segacd/ に置く
-  - NDS系BIOSは bios/nds/ に置く
-    - 類推対応で動作確認してない(なくても動作可)
-  - PCE系BIOSは bios/pcengine/ に置く
-  - PS1系BIOSは bios/psx/ に置く
-  - PS2系BIOSは bios/ps2/ に置く
-  - PS3系BIOSは bios/ps3/ に置く
-    - 類推対応で動作確認してない(未所持)
-  - SFC系BIOSは bios/snes/ に置く
-    - 類推対応で動作確認してない(未所持)
-  - SS系BIOSは bios/saturn/ に置く
-- _TimezoneBeUTC
-  - core: batocera.conf 初期設定のみ
-- _UnifyNDSControlling
-  - desmume: ボタンアサインをmelondsに合わせる
 
 ## Problem
 
