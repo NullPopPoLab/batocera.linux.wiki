@@ -5,6 +5,7 @@
 - BatoceraWIP220105: NG
   - サウンドが出ない
   - UI切り替えが異様に遅い
+  - ゲーム起動時ハングアップ
 - BatoceraWIP220102: OK
   - ここから再派生予定
 - BatoceraWIP211216: OK
