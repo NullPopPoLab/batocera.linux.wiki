@@ -4,9 +4,9 @@
   - サウンドが出ない
   - UI切り替えが異様に遅い
   - ゲーム起動時ハングアップ
-- BatoceraWIP220105: OK
-  - ↑から戻し足りないだけだった、セーフ
+- BatoceraWIP220110: OK
   - ここから再派生予定
+- BatoceraWIP220105: OK
 - BatoceraWIP220102: OK
 - BatoceraWIP211216: OK
   - NullPopPoCustom220114 派生元
