@@ -64,11 +64,6 @@
 
 ## Problem
 
-### ハングアップ箇所
-
-- MetaDataのDescriptionに何か記入されている状態でDescription編集に入ると100%発生
-  - こんなとこいぢった覚えないので派生元更新すれば治ると信じたい(のが一区切りつけた理由)
-
 ### 追加ボタンアイコン
 
 batocera-emulationstation/resources/help/button_c.svg とか。  
