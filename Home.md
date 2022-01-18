@@ -57,6 +57,9 @@
   - ごちゃついたBIOSファイル群を機種毎にディレクトリ分け
 - _TimezoneBeUTC(*): タイムゾーンはUTCにしようｚ
 - _UnifyNDSControlling(*): NDSコアのボタンアサイン統一
+- _UnifyNESControlling: FC系コアのディスク操作ボタンをHotKeyのCD操作に寄せる
+  - ひとまず L1→eject L2→change で
+  - 将来的にはCD操作インタフェイスに合わせてHotKeyに追い出したい
 
 - \_\_Issue_*: 問題調査用
 - \_\_KB_*: ちょっとした情報提示用
