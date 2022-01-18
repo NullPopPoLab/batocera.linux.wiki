@@ -72,7 +72,7 @@
 batocera-emulationstation/resources/help/button_c.svg とか。  
 文字入れてるはずなのに枠しか出てこない理由がよくわかんない。  
 
-あと、RetroarchのConfigでアイコンがズレてる。  
+あと、RetroarchのQuickMenu/Controlsでアイコンがズレてる。  
 本家RetroArchでは直せた問題だけど、Batoceraではなんか違うらしい。  
 
 ### 有線LAN接続認識しない問題
