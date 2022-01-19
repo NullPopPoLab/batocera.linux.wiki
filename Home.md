@@ -56,6 +56,7 @@
 - _SortOutBIOS(*): BIOS置き場整理
   - ごちゃついたBIOSファイル群を機種毎にディレクトリ分け
 - _TimezoneBeUTC(*): タイムゾーンはUTCにしようｚ
+- _UnifyDiskControlling: コントローラでのディスク操作共通化
 - _UnifyNDSControlling(*): NDSコアのボタンアサイン統一
 - _UnifyNESControlling(*): FC系コアのディスク操作ボタンをHotKeyのCD操作に寄せる
   - ひとまず L1→eject L2→change で
