@@ -58,9 +58,8 @@
 - _TimezoneBeUTC(*): タイムゾーンはUTCにしようｚ
 - _UnifyDiskControlling: コントローラでのディスク操作共通化
 - _UnifyNDSControlling(*): NDSコアのボタンアサイン統一
-- _UnifyNESControlling(*): FC系コアのディスク操作ボタンをHotKeyのCD操作に寄せる
-  - ひとまず L1→eject L2→change で
-  - 将来的にはCD操作インタフェイスに合わせてHotKeyに追い出したい
+- _UnifyNESControlling: FC系コアのディスク操作ボタンをHotKeyのCD操作に寄せる
+  - _UnifyDiskControlling できたのでこっち没
 
 - \_\_Issue_*: 問題調査用
 - \_\_KB_*: ちょっとした情報提示用
