@@ -18,6 +18,7 @@
   - BatoceraWIP*Patching: 公式patch適用済状態
 - NullPopPoCustom: マイカスタム版 (こっちが本題だよ)
   - さらに、一区切りついたところで日付でサフィクス付けてタグ打ち
+- NullPopPoCustomWIP: マイカスタム版の作業中状態
 
 ### テーマ別 
 
@@ -51,12 +52,16 @@
   - せっかくMD,SS,N64とか対応してるんだから表面右にちゃんと6ボタン載ってるゲームコントローラ使いたい
 - _MaxPlayersRealistically(*): 最大プレイヤー数初期値をほどほどに抑える
   - プレイヤー16人並列操作とかそんなゲームないわけで余計な処理削減あるのみ
+- _MSXMoreMachines(*): BlueMSXで各国の本体を選択できるようにしとく
+  - BlueMSXには機種別の定義が用意されているが、全部入れるとメニュー壊れる模様
 - _RealAspectRatio(*): 実機に忠実な画面縦横比とする
 - _RedefineWSControlling(*): WS実機のボタン位置関係を考慮したアサイン変更
   - これは16ボタン化するまでもないので別対応
 - _SortOutBIOS(*): BIOS置き場整理
   - ごちゃついたBIOSファイル群を機種毎にディレクトリ分け
 - _TimezoneBeUTC(*): タイムゾーンはUTCにしようｚ
+- _UngroupMSX(*): MSXの世代別サブメニュー廃止
+  - ついでにturboRでm3u使えないバグ修正しとく
 - _UnifyDiskControlling: コントローラでのディスク操作共通化
 - _UnifyNDSControlling(*): NDSコアのボタンアサイン統一
 - _UnifyNESControlling: FC系コアのディスク操作ボタンをHotKeyのCD操作に寄せる
