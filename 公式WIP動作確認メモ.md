@@ -15,10 +15,11 @@
 - BatoceraWIP220102: OK(注)
   - ここから BatoceraWIP220114 と同様の問題あり。
   - Linux 5.15.11 を疑い、これだけ 5.15.2 に戻してみたが、解決せず。
+    - 他に関係していそうなパッケージは mesa3d pipewire sdl2 の3つ。
 - BatoceraWIP211216: OK
   - NullPopPoCustom220114 派生元
   - 当時は問題なかったが、現時点でこのソースからビルドすると勝手に Linux 5.15.11 に差し替えてくる。
     - このソースで Linux 5.15.11 を適用すると BatoceraWIP220114 と同様の問題発生。
-    - ブランチ __KB_RollbackLinuxTo5_15_2 にて強制的にバージョンを戻すことで解決。
+    - ブランチ __KB_RollbackLinuxTo5_15_2 にて強制的にバージョンを戻し、さらに output/x86_64/build/ からOS側のディレクトリを全て消すことで解決。
 - Batocera32: NG
   - ビルド不能になったため放棄
