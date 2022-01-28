@@ -26,8 +26,9 @@
 詳細は[変更箇所](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%A4%89%E6%9B%B4%E7%AE%87%E6%89%80)で  
 (*) はNullPopPoCustom反映済  
 
-- _AdditionalKeys: オールドPC系コアで未アサインのキーを使えるようにキーコード追加定義
+- _AdditionalKeys(*): オールドPC系コアで未アサインのキーを使えるようにキーコード追加定義
 - _AddRetroKeyboard(*): オールドPC系コアでコントローラからRetroKeyboardにアサインできるようにしとく
+- _AdvancedM3U: [m3u機能強化](https://github.com/NullPopPoLab/batocera.linux/wiki/Advanced-M3U)
 - _Bezelfree(*): 初期設定でベゼルoff
   - 画面が狭くなる邪魔な機能だし、毎度手動で設定するのめんどい
 - _ConfigInitializer: 未設定時の規定値と初期設定値を区別
@@ -75,6 +76,11 @@
 
 ## Problem
 
+### あるとき突然実行不能になる厄介な問題
+
+システム更新時に遅効性毒物仕込まれる系  
+[詳細](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%85%AC%E5%BC%8FWIP%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D%E3%83%A1%E3%83%A2)
+
 ### 追加ボタンアイコン
 
 batocera-emulationstation/resources/help/button_c.svg とか。  
@@ -114,21 +120,12 @@ ERROR 404: Not Found.
   - zip,7z,chd,m3uなど各コア内から切り離して共通機能化
   - というかROMイメージ渡すインタフェイスから共通化要る
 
-- オールドPC系のディスク関連
-  - m3uを拡張
-    - 起動ディスク設定を追加
-    - FDD以外のデバイスも設定
-
 - オールドPC系のキーアサイン
   - RetroKeyboardでアサイン利くけど、毎回全設定めんどいから規定値決めときたいなぁ
 
 - SS系コア
   - 可能なら拡張メモリ載せたい
     - ちゃんと認識されるケースもあるような
-
-- msx*
-  - ROM2スロットに対応したい
-  - ROMゲームでもユーザディスク対応したい
 
 - windows
   - 複数起動手段の設定,選択に対応したい
