@@ -9,7 +9,7 @@
   - 初回の動作確認時、buildroot更新忘れがあった。
     - buildrootを更新して確認したところ、 BatoceraWIP220114 と同様の問題発生。
       - この問題は BatoceraWIP220102 まで遡る。
-  - buildrootを BatoceraWIP211216 相当まで戻すことで正常化確認。
+  - buildrootだけ BatoceraWIP211216 相当まで戻すことで正常化確認。
 - BatoceraWIP220110: OK(注)
 - BatoceraWIP220105: OK(注)
 - BatoceraWIP220102: OK(注)
