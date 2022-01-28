@@ -16,7 +16,7 @@
   - ここから BatoceraWIP220114 と同様の問題あり。
   - Linux 5.15.11 を疑い、これだけ 5.15.2 に戻してみたが、解決せず。
     - 他の容疑者は mesa3d pipewire sdl2 の3つ。
-- BatoceraWIP211216: OK
+- BatoceraWIP211216: OK(注)
   - NullPopPoCustom220114 派生元
   - 当時は問題なかったが、現時点でこのソースからビルドすると勝手に Linux 5.15.11 に差し替えてくる。
     - このソースで Linux 5.15.11 を適用すると BatoceraWIP220114 と同様の問題発生。
