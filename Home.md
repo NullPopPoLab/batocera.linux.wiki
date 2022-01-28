@@ -78,8 +78,8 @@
 
 ### あるとき突然実行不能になる厄介な問題
 
-システム更新時に遅効性毒物仕込まれる系  
-[詳細](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%85%AC%E5%BC%8FWIP%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D%E3%83%A1%E3%83%A2)
+システム更新時に遅効性毒物仕込まれる系
+[(詳細)](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%85%AC%E5%BC%8FWIP%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D%E3%83%A1%E3%83%A2)
 
 ### 追加ボタンアイコン
 
