@@ -4,12 +4,21 @@
   - サウンドが出ない
   - UI切り替えが異様に遅い
   - ゲーム起動時ハングアップ
-- BatoceraWIP220112: OK
-  - ここから再派生予定
-- BatoceraWIP220110: OK
-- BatoceraWIP220105: OK
-- BatoceraWIP220102: OK
+- BatoceraWIP220112: OK(注)
+  - ここから再派生
+  - 初回の動作確認時、buildroot更新忘れがあった。
+    - buildrootを更新して確認したところ、 BatoceraWIP220114 と同様の問題発生。
+      - この問題は BatoceraWIP220102 まで遡る。
+  - buildrootを BatoceraWIP211216 相当まで戻すことで正常化確認。
+- BatoceraWIP220110: OK(注)
+- BatoceraWIP220105: OK(注)
+- BatoceraWIP220102: OK(注)
+  - ここから BatoceraWIP220114 と同様の問題あり。
+  - Linux 5.15.11 を疑い、これだけ 5.15.2 に戻してみたが、解決せず。
 - BatoceraWIP211216: OK
   - NullPopPoCustom220114 派生元
+  - 当時は問題なかったが、現時点でこのソースからビルドすると勝手に Linux 5.15.11 に差し替えてくる。
+    - このソースで Linux 5.15.11 を適用すると BatoceraWIP220114 と同様の問題発生。
+    - ブランチ __KB_RollbackLinuxTo5_15_2 にて強制的にバージョンを戻すことで解決。
 - Batocera32: NG
   - ビルド不能になったため放棄
