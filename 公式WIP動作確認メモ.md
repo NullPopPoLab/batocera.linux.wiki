@@ -21,6 +21,11 @@
   - 当時は問題なかったが、現時点でこのソースからビルドすると勝手に Linux 5.15.11 に差し替えてくる。
     - このソースで Linux 5.15.11 を適用すると BatoceraWIP220114 と同様の問題発生。
       - つまり BatoceraWIP211216+Linux 5.15.11 でも BatoceraWIP220102-5.15.11 でもダメだという複合的な何か。
-    - ブランチ __KB_RollbackLinuxTo5_15_2 にて強制的にバージョンを戻し、さらに output/x86_64/build/ からOS側のディレクトリを全て消すことで解決。
+    - ブランチ __KB_RollbackLinuxTo5_15_2 にて強制的にバージョンを戻し、さらに output/x86_64/build/ から以下のディレクトリを全て消すことで解決。
+      - bauh-*
+      - batocera-*
+      - buildroot-*
+      - busybox-*
+      - linux-*
 - Batocera32: NG
   - ビルド不能になったため放棄
