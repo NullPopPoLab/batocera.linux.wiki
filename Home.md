@@ -28,7 +28,7 @@
 
 - _AdditionalKeys(*): オールドPC系コアで未アサインのキーを使えるようにキーコード追加定義
 - _AddRetroKeyboard(*): オールドPC系コアでコントローラからRetroKeyboardにアサインできるようにしとく
-- _AdvancedM3U: [m3u機能強化](https://github.com/NullPopPoLab/batocera.linux/wiki/Advanced-M3U)
+- _AdvancedM3U(*): [m3u機能強化](https://github.com/NullPopPoLab/batocera.linux/wiki/Advanced-M3U)
 - _Bezelfree(*): 初期設定でベゼルoff
   - 画面が狭くなる邪魔な機能だし、毎度手動で設定するのめんどい
 - _ConfigInitializer: 未設定時の規定値と初期設定値を区別
