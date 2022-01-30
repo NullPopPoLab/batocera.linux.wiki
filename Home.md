@@ -69,10 +69,9 @@
 
 ### 中途半端な状態
 
-- _MetaImageDirectory: MetaData編集で指定したファイルを所定の位置に格納
-  - スクショ整理でMetaから外れる問題対策
-  - 全く同じっぽい趣旨の機能として既にScraperってのがあるらしい 正常動作してないみたいだけど
-    - というわけで、この機能復旧したらゴミ
+- _MetaImageDirectory: Meta用の格納場所を用意する
+  - roms/**/images/ とか邪魔なので meta/ に移動
+  - 選択開始位置は screenshots/ に固定
 
 ### 没。
 
