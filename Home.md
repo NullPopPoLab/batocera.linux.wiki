@@ -53,6 +53,8 @@
   - せっかくMD,SS,N64とか対応してるんだから表面右にちゃんと6ボタン載ってるゲームコントローラ使いたい
 - _MaxPlayersRealistically: 最大プレイヤー数初期値をほどほどに抑える
   - プレイヤー16人並列操作とかそんなゲームないわけで余計な処理削減あるのみ
+- _MetaImageDirectory: Meta用ファイルの格納場所を scraper/ にまとめる
+  - ついでにMetaData編集での選択開始位置は screenshots/ に固定
 - _MSXMoreMachines: BlueMSXで各国の本体を選択できるようにしとく
   - BlueMSXには機種別の定義が用意されているが、全部入れるとメニュー壊れる模様
 - _RealAspectRatio: 実機に忠実な画面縦横比とする
@@ -66,12 +68,6 @@
   - ついでにturboRでm3u使えないバグ修正しとく
 - _UnifyDiskControlling: コントローラでのディスク操作共通化
 - _UnifyNDSControlling: NDSコアのボタンアサイン統一
-
-### 中途半端な状態
-
-- _MetaImageDirectory: Meta用の格納場所を用意する
-  - roms/**/images/ とか邪魔なので scraper/ に移動
-  - 選択開始位置は screenshots/ に固定
 
 ### 没。
 
