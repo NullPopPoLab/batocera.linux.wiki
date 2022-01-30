@@ -70,7 +70,7 @@
 ### 中途半端な状態
 
 - _MetaImageDirectory: Meta用の格納場所を用意する
-  - roms/**/images/ とか邪魔なので meta/ に移動
+  - roms/**/images/ とか邪魔なので scraper/ に移動
   - 選択開始位置は screenshots/ に固定
 
 ### 没。
