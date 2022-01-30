@@ -85,6 +85,10 @@
 
 ## Problem
 
+### MSXのキー操作
+
+コントローラのアサイン通りに押されてないとか、aキー押したらF2が同時に反応したりとか、いろいろ怪しげ。  
+
 ### 追加ボタンアイコン
 
 batocera-emulationstation/resources/help/button_c.svg とか。  
