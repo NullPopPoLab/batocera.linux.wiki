@@ -54,6 +54,26 @@ PC/ATキーボードと名称が同じやつは省略。
 
 ## px68k
 
+- ^ ← =
+- : ← '
+- ROLLUP ← PgUp
+- ROLLDOWN ← PgDn
+- テンキー, ← 追加定義(KP_COMMA)
+- 記号入力 ← PrtScn
+- 登録 ← ScrLk
+- XF1 ← F11
+- XF2 ← F12
+- XF3 ← F13
+- XF4 ← F14
+- XF5 ← F15
+- かな ← 追加定義(KANA)
+- ローマ字 ← 追加定義(ROMAN)
+- コード入力 ← 追加定義(CODE)
+- ひらがな ← 追加定義(HIRAGANA)
+- 全角 ← 追加定義(ZENKAKU)
+- COPY ← 追加定義(COPY)
+- Opt.1 ← 左Alt
+- Opt.2 ← 右Alt
 
 ## xmil
 
