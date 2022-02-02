@@ -67,6 +67,8 @@
   - ごちゃついたBIOSファイル群を機種毎にディレクトリ分け
 - _SupportM3U: M3U未対応コアに追加
 - _TimezoneBeUTC: タイムゾーンはUTCにしようｚ
+- _TitleShotThumbnail: サムネイルをタイトル画面に変更
+  - 不完全だけど、自分で使う設定では対応できてるので後はどーでもいー←
 - _UngroupMSX: MSXの世代別サブメニュー廃止
   - ついでにturboRでm3u使えないバグ修正しとく
 - _UnifyDiskControlling: コントローラでのディスク操作共通化
