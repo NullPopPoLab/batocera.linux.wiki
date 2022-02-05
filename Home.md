@@ -11,84 +11,25 @@
 を辿ると少しは楽かもしれない。  
 ただし、フルビルドにン十時間の世界なので覚悟よろし。  
 
-## Branches
+## Extra Features
 
-- master: 公式ソース追跡用 (だから単純にgit cloneだけでは公式WIPでしかないよ)
-- BatoceraWIP*: 公式WIP相当 (サフィクスは日付)
-  - BatoceraWIP*Patching: 公式patch適用済状態
-- NullPopPoCustom: マイカスタム版 (こっちが本題だよ)
-  - さらに、一区切りついたところで日付でサフィクス付けてタグ打ち
-- NullPopPoCustomWIP: マイカスタム版の作業中状態
-- NullPopPoCustom220114RebasedFix: NullPopPoCustom220114Rebased タグに問題あるので修正版
-
-### テーマ別 
-
-ブランチ元と差分とる趣旨  
-詳細は[変更箇所](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%A4%89%E6%9B%B4%E7%AE%87%E6%89%80)で  
-
-### NullPopPoCustom反映済  
-
-- _AdditionalKeys: オールドPC系コアで未アサインのキーを使えるようにキーコード追加定義
-- _AddRetroKeyboard: オールドPC系コアでコントローラからRetroKeyboardにアサインできるようにしとく
-- _AdvancedM3U: [m3u機能強化](https://github.com/NullPopPoLab/batocera.linux/wiki/Advanced-M3U)
-- _Bezelfree: 初期設定でベゼルoff
-  - 画面が狭くなる邪魔な機能だし、毎度手動で設定するのめんどい
-- _CreateRetroarchInputsDirectory: 不足ディレクトリ補完
-  - RetroArchでコントローラ別設定が保存できない問題対策
-- _EditCoreConfig: コア設定調整
-- _EditCoreList: コア再編
-  - 16ボタン操作対応で不適な既定コアは変更
-- _EditGenres: ジャンル再編
-  - 大カテ~小カテの関係性を明瞭に
-  - 日本のゲームにも適応させる
-  - 複数選択できるということで属性定義も追加
-- _EditHotKeys: ホットキー再編
-  - 16ボタンコントローラでの操作に特化
-  - よく使うものを最選定
-  - キーボード操作のホットキーは操作の妨げになるので全除去
-- _EditMenu: メニュー再編
-  - よく使うものを最上部または最下部にまとめる方針で
-- _For2DiskDrives: 2ディスクドライブ対応
-  - オールドPC系コアで2ドライブ両方のディスク入れ替えに対応
-  - ディスク選択は1系統のままで、Eject切替だけを2系統に増やす
-  - ついでにディスクイメージファイル関連の機能整備
-- _For16Buttons: 16ボタン対応
-  - せっかくMD,SS,N64とか対応してるんだから表面右にちゃんと6ボタン載ってるゲームコントローラ使いたい
-- _MaxPlayersRealistically: 最大プレイヤー数初期値をほどほどに抑える
-  - プレイヤー16人並列操作とかそんなゲームないわけで余計な処理削減あるのみ
-- _MetaImageDirectory: Meta用ファイルの格納場所を scraper/ にまとめる
-  - ついでにMetaData編集での選択開始位置は screenshots/ に固定
-- _MSXMoreMachines: BlueMSXで各国の本体を選択できるようにしとく
-  - ほんとは機種別の定義を全入りにすべきかもしれないが、128項目超えるとメニュー壊れる模様
-- _RealAspectRatio: 実機に忠実な画面縦横比とする
-- _RedefineWSControlling: WS実機のボタン位置関係を考慮したアサイン変更
-  - これは16ボタン化するまでもないので別対応
-- _SortOutBIOS: BIOS置き場整理
-  - ごちゃついたBIOSファイル群を機種毎にディレクトリ分け
-- _SupportM3U: M3U未対応コアに追加
-- _TimezoneBeUTC: タイムゾーンはUTCにしようｚ
-- _TitleShotThumbnail: サムネイルをタイトル画面に変更
-  - 不完全だけど、自分で使う設定では対応できてるので後はどーでもいー←
-- _UngroupMSX: MSXの世代別サブメニュー廃止
-  - ついでにturboRでm3u使えないバグ修正しとく
-- _UnifyDiskControlling: コントローラでのディスク操作共通化
-- _UnifyNDSControlling: NDSコアのボタンアサイン統一
-
-### 没。
-
-- _ConfigInitializer: 未設定時の規定値と初期設定値を区別
-  - 初期設定後も未設定扱いされる問題の対策
-  - 現状無用
-- _UnifyNESControlling: FC系コアのディスク操作ボタンをHotKeyのCD操作に寄せる
-  - _UnifyDiskControlling できたのでこっちもういらない
-
-### その他
-
-- \_\_Issue_*: 問題調査用
-- \_\_KB_*: ちょっとした情報提示用
-- \_\_Test_*: テスト用
+- 16ボタンなゲームコントローラ前提で諸機能再整備
+  - ストリートファイターIIとかでまともな6ボタン操作対応
+- キーボードはキーボードとして使うため既定のホットキー設定除去
+- オールドPC特有のキー操作を行うためにキー設定追加
+- オールドPCの2FDD対応
+- ディスク交換操作の共通化
+- M3U未対応コアへの追加対応
+  - オールドPCではフロッピードライブ以外も指定可
+- MetaData置き場整理
+- ジャンル再編
+- UI再編
 
 ## Problem
+
+### NetPlay非対応
+
+- 互換性のない変更を行っている上、個人的無用な機能なので封印
 
 ### オールドPCのキー操作
 
