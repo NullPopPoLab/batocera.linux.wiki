@@ -96,6 +96,7 @@ ERROR 404: Not Found.
 
 - windows
   - 複数起動手段の設定,選択に対応したい
+  - batからの起動に対応したい
   - m3u,chdに対応したい
 
 - easyrpg
