@@ -57,7 +57,7 @@
   - 日本のゲーム的に違和感あるとこの補完
   - そもそもジャンルというか属性的な仕様で複数選択も利くので属性的な意味合いでもいろいろと
 
-その他細かい変更は[変更箇所](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%A4%89%E6%9B%B4%E7%AE%87%E6%89%80)参照  
+その他細かい変更点は[変更箇所](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%A4%89%E6%9B%B4%E7%AE%87%E6%89%80)参照  
 
 ## Problem
 
