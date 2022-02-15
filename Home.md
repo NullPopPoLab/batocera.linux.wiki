@@ -102,6 +102,10 @@ ERROR 404: Not Found.
 
 ## ToDo 
 
+- EnulationStation
+  - MetaData抜きでいいからScraper置き場に複数のスクショを溜めたい
+  - View Game MediaでMetaDataではなくScraper置き場から拾って表示したい
+
 - SS系コア
   - 可能なら拡張メモリ載せたい
     - ちゃんと認識されるケースもあるような
