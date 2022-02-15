@@ -46,6 +46,8 @@
   - よく使うものは先頭または末尾にまとめる
   - 設定セーブ系は末尾で
 
+その他細かい変更は[変更箇所](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%A4%89%E6%9B%B4%E7%AE%87%E6%89%80)参照  
+
 ## Problem
 
 ### NetPlay非対応
