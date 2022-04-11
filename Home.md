@@ -70,7 +70,7 @@
   - 標準のm3u書式では認識されなくなった
   - [Advanced M3U](https://github.com/NullPopPoLab/batocera.linux/wiki/Advanced-M3U) 拡張記述ならいける
 - ハードディスクイメージから起動不可
-  - FD起動ならいける
+  - FD起動から C: AUTOEXEC でいける
 - (使い物にならない)MIDIボード載ってることになってる
   - 自動認識しているゲームでBGM鳴らんの (アルテアブラッドとか)
   - 強制off設定要りそう
