@@ -145,6 +145,9 @@ ERROR 404: Not Found.
   - MetaData抜きでいいからScraper置き場に複数のスクショを溜めたい
   - View Game MediaでMetaDataではなくScraper置き場から拾って表示したい
 
+- RetroArch
+  - フォルダ内のゲーム毎設定名等にはフォルダ名も含めるべき
+
 - SS系コア
   - 可能なら拡張メモリ載せたい
     - ちゃんと認識されるケースもあるような
