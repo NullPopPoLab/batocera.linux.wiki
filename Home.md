@@ -167,6 +167,7 @@ ERROR 404: Not Found.
 - px68k
   - 起動時、configに書き出されたFDD,HDD設定を反映しない
   - 起動時、sram.datをロードしない
+    - 最近甦ったらしい[ウィルス問題](https://www.beep-shop.com/blog/19808/)の対策
 
 - windows
   - 複数起動手段の設定,選択に対応したい
