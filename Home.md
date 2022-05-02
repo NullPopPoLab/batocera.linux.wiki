@@ -66,15 +66,9 @@
 
 ### x68000
 
-- m3u認識不良エンバグ
-  - 標準のm3u書式では認識されなくなった
-  - [Advanced M3U](https://github.com/NullPopPoLab/batocera.linux/wiki/Advanced-M3U) 拡張記述ならいける
-- ハードディスクイメージから起動不可
-  - FD起動から C: || AUTOEXEC でいける
-  - bios/keropi/config のFDD設定消せばHDDから起動できることを確認
 - (使い物にならない)MIDIボード載ってることになってる
   - 自動認識しているゲームでBGM鳴らんの (アルテアブラッドとか)
-  - 強制off設定要りそう
+  - 強制off設定を試したらどっかで引っかかってるらしくハングアップする謎
 
 ### NetPlay非対応
 
@@ -163,11 +157,6 @@ ERROR 404: Not Found.
 
 - np2kai
   - V30相当のクロック設定要る
-
-- px68k
-  - 起動時、configに書き出されたFDD,HDD設定を反映しない
-  - 起動時、sram.datをロードしない
-    - 最近甦ったらしい[ウィルス問題](https://www.beep-shop.com/blog/19808/)の対策
 
 - windows
   - 複数起動手段の設定,選択に対応したい
