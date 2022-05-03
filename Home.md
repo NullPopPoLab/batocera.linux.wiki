@@ -64,6 +64,8 @@
 
 ## Problem
 
+[看板](https://github.com/users/NullPopPoLab/projects/3)に移行中  
+
 ### x68000
 
 - (使い物にならない)MIDIボード載ってることになってる
@@ -135,6 +137,8 @@ ERROR 404: Not Found.
 しかしパッケージ数も膨大なためかなりめんどげ。  
 
 ## ToDo 
+
+[看板](https://github.com/users/NullPopPoLab/projects/3)に移行中  
 
 - EnulationStation
   - MetaData抜きでいいからScraper置き場に複数のスクショを溜めたい
