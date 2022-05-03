@@ -144,9 +144,9 @@ ERROR 404: Not Found.
 
 - RetroArch
   - フォルダ内のゲーム毎設定名等にはフォルダ名も含めるべき
-    - \*.rmp: 操作定義
-    - \*.opt: オプション
-    - \*.state\*: セーブステート
+    - \*.rmp (Controls設定)
+    - \*.opt (Option設定)
+    - \*.state\* (セーブステート)
 
 - SS系コア
   - 可能なら拡張メモリ載せたい
