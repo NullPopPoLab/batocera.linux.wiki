@@ -138,36 +138,4 @@ ERROR 404: Not Found.
 
 ## ToDo 
 
-[看板](https://github.com/users/NullPopPoLab/projects/3)に移行中  
-
-- EnulationStation
-  - MetaData抜きでいいからScraper置き場に複数のスクショを溜めたい
-  - View Game MediaでMetaDataではなくScraper置き場から拾って表示したい
-  - ALL GAMES にスクショ画像とか入ってるの邪魔
-  - ドキュメントビュアはHTMLにも対応させたいところ
-
-- RetroArch
-  - フォルダ内のゲーム毎設定ファイル等pathにはディレクトリ名も含めるべき
-    - \*.rmp (Controls設定)
-    - \*.opt (Option設定)
-    - \*.state\* (セーブステート)
-
-- SS系コア
-  - 可能なら拡張メモリ載せたい
-    - ちゃんと認識されるケースもあるような
-
-- BlueMSX
-  - ゲーム毎設定にMSX1/2/2+/turboRの選択を追加
-    - 同じゲームで2+/turboR切り替え起動とか
-
-- オールドPC系コア
-  - コントローラ方向操作からテンキー8方向に反映させるモードが要る
-
-- np2kai
-  - V30相当のクロック設定要る
-
-- windows
-  - 複数起動手段の設定,選択に対応したい
-  - batからの起動に対応したい
-    - このあたり、Windows側でランチャ仕込む方が早そう
-  - m3u,chdに対応したい
+[看板](https://github.com/users/NullPopPoLab/projects/3) 参照  
