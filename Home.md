@@ -50,6 +50,8 @@
 - romsにいろいろごちゃごちゃ入ってるの嫌や
   - MetaData置き場は scraper/ にまとめる
   - roms/\*/_info.txt は roms/0000_info_0000/\*.txt にまとめる
+- romsの階層に合わせてconfigsやsavesも階層に分ける
+  - 別ディレクトリに同名ファイルがあるときconfigsやsavesが競合する問題を解決
 
 ### UI整備
 
