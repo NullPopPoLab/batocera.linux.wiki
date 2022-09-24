@@ -109,4 +109,5 @@ ERROR 404: Not Found.
 
 ### その他
 
-[看板](https://github.com/users/NullPopPoLab/projects/3) 参照  
+[旧看板](https://github.com/users/NullPopPoLab/projects/3)   
+[新看板](https://github.com/users/NullPopPoLab/projects/5/views/1)  
