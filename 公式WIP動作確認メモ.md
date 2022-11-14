@@ -2,6 +2,8 @@
 
 - BatoceraWIP220923: NG
   - クリーンビルド不可
+- MaybeBatocera35: NG
+  - クリーンビルド不可
 - Batocera34: NG
   - 一部ソース消失してたので Batocera34Fix で対応
   - ただし後日クリーンビルドでも起動不可になったので無理
