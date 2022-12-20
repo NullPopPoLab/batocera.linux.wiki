@@ -66,7 +66,7 @@
 - ゲーム毎設定
   - ゲーム毎に切り替え必要そうな設定の追加
   - 別ディレクトリにある同名ファイルに対する設定書き分け対応
-- [EmulationStation webフロントエンド](https://github.com/NullPopPoLab/batocera.linux/wiki/EnulationStation-%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89)整備
+- [EmulationStation Webフロントエンド](https://github.com/NullPopPoLab/batocera.linux/wiki/EnulationStation-Web%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89)整備
   - MetaDataエディタ搭載
   - スクリーンショット閲覧対応
   - scraper内のファイル閲覧対応
