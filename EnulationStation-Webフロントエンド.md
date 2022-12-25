@@ -72,3 +72,14 @@ MetaDataの編集フォームです。
 - Notes: (NullPopPoCustom専用) 雑多な情報
 - Bugs: (NullPopPoCustom専用) バグ情報
 - Submit ボタン: 編集内容の反映
+- Quit ボタン: 編集内容を撤回して戻る
+
+### ジャンル選択
+![genres](https://user-images.githubusercontent.com/34468098/209465593-c4dc333c-cd24-4616-bc2a-771f369f44c2.jpg)
+
+複数選択可。  
+[ジャンル説明](https://github.com/NullPopPoLab/batocera.linux/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%AB)
+サブジャンルを選択するとメインジャンルが自動的に追加され、  
+メインジャンルを外すと全てのサブジャンルも外されます。  
+同様に Submit ボタンで反映、 Quit ボタンで撤回。  
+
