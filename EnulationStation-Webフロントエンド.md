@@ -95,11 +95,11 @@ NullPopPoCustomでは、各種メディアファイルをromsには置かず、
 - docs.json ファイル: ドキュメントリンクをゲームビューに追加します
 
 ### docs.json
-`{
-  "リンク表示名":"URLまたはscraper以下の相対path",
-  "リンク表示名":"URLまたはscraper以下の相対path",
-　　　:
-  "":"†"
+`{  
+  "リンク表示名":"URLまたはscraper以下の相対path",  
+  "リンク表示名":"URLまたはscraper以下の相対path",  
+　　　:  
+  "":"†"  
 }`
 な感じ。  
 空文字列のキーは無視されます。  
