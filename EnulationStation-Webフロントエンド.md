@@ -1,7 +1,8 @@
 EmulationStationにはwebサーバ機能がありまして、  
 SYSTEM SETTINGS/DEVELOPER/ENABLE PUBLIC WEB ACCESS  
 をonにしてEmulationStationを再起動すると  
-Batocera端末IPのポート1234からアクセスできます。  
+http://(Batocera端末IP):1234/index.html  
+からアクセスできます。  
 
 **(認証もないし脆弱性対策絶無なので絶っっっっっっ対インターネットに公開しちゃﾀﾞﾒﾀﾞﾖ)**  
 
