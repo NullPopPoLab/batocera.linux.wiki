@@ -10,6 +10,8 @@ APIとしてはそれなりに機能揃ってまして、
 MetaDataの編集ぐらいはできるようになってます。  
 
 それでこの度、そのMetaData編集を含めていろいろ実装してみました。  
+いくつかの機能はNullPopPoCustom専用ですが、本家Batoceraでも互換性のある部分なら  
+専用のProxyを用意するとかして使えるかもしれない。  
 
 ## ゲームリスト
 ![home](https://user-images.githubusercontent.com/34468098/209464363-71813fe1-4ba0-4ec3-9cae-336c26830495.jpg)
@@ -20,3 +22,53 @@ Rating, Favorite, Hidden については、リストから直接変更できま�
 - Export ボタンで一覧のTSV書き出し
 - Import ボタンで一覧(に対応するMetaData)のTSV取り込み
 
+## メディアビュア
+![ssv](https://user-images.githubusercontent.com/34468098/209464553-6cefbe42-dd7c-430b-b470-5987f58d34ca.jpg)
+
+Screenshots については、ゲーム一覧の代わりにビュアが開きます。  
+- ← → ボタンでファイル変更
+- × ボタンで終了
+
+## ゲームビュー
+![gameview](https://user-images.githubusercontent.com/34468098/209464782-e9c112f4-1a7b-4c8d-9e89-b030b5c3fc95.jpg)
+
+ゲーム一覧から Detail ボタンで当該ゲームについてのページが開きます。  
+MetaData に登録されているメディアは、ここから閲覧できます。 
+その他、  
+- (NullPopPoCustom専用) Jukebox ボタンでjukeboxフォルダ内のメディア閲覧(後述)
+- (NullPopPoCustom専用) SlideShow ボタンでslideshowフォルダ内のメディア閲覧(後述)
+- Meta ボタンでMetaData編集
+- Quit ボタンで一覧に戻る
+
+## Metaエディタ
+![metaedit](https://user-images.githubusercontent.com/34468098/209464898-5793062f-76f4-4c5c-bf60-58c044bf1bd4.jpg)
+
+MetaDataの編集フォームです。  
+メディアファイルと集計データに関するものは編集対象から除外されます。  
+- Powered by: 本家のarcadesystem相当部分。ディスクシステムとかスーファミターボとか書く想定。
+- Captional Title: 本家のname相当部分。EmulationStationでの表示名。
+- Formal Title: (NullPopPoCustom専用) 正式なタイトル表記
+- Sortable Title: (NullPopPoCustom専用) 本家で封印されていた機能で、ソート処理向けのタイトル表記(を想定) (英大文字と数字と濁点抜きひらがなだけで記述とか)
+- Family: ゲームのシリーズ名
+- Description: ゲームの概要
+- Rating: いわずと知れた5段階評価だけど、★1状態でもう一度★を押すと★0に戻せる。
+- Runnable: (NullPopPoCustom専用) 起動確認済フラグ
+- Kid Game: EmulationStationのUIをKIDモードにしたときでも有効なゲームとする
+- Favorite: お気に入りコレクションに含める
+- Hidden: EmulationStationでの一覧から消す
+- Region: 地域コード
+- Lang: 言語コード
+- Release Date: 発売日 (YYYY-MM-DD形式で)
+- Developer: 開発元
+- Publisher: 発売元
+- Genres: Edit ボタンでジャンル選択
+- Players: 最大プレイヤー人数 (整数のみ有効)
+- Premise: (NullPopPoCustom専用) 前提事項
+- Story: (NullPopPoCustom専用) ストーリー
+- Rule: (NullPopPoCustom専用) ゲームルール
+- Operation: (NullPopPoCustom専用) 操作説明
+- Credit: (NullPopPoCustom専用) 開発者名
+- Tips: (NullPopPoCustom専用) 役に立つ情報
+- Notes: (NullPopPoCustom専用) 雑多な情報
+- Bugs: (NullPopPoCustom専用) バグ情報
+- Submit ボタン: 編集内容の反映
