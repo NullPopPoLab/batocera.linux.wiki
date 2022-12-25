@@ -109,3 +109,24 @@ NullPopPoCustomでは、各種メディアファイルをromsには置かず、
 (ウチのエディタ、英数しか使ってないファイルはShift_JIS扱いすんの)  
 URLと相対pathは : があるかで判定されます(手抜き)  
 なお、plain textへのリンクを書くときは対象ファイルをBOM付きUTF-8にしておきましょう。  
+
+## TSV編集
+
+とりあえず[LibreOffice](https://ja.libreoffice.org/) Calc推奨。  
+Excelでも編集は可。最近のはよくわかんないけど、10年ぐらい前はUTF-8と相性悪くて  
+一旦メモ帳で開いたのを全コピー→Excelペーストとかいった変態手順を要したので  
+推奨はしてない。  
+![TSV](https://user-images.githubusercontent.com/34468098/209468801-8afe213a-674c-403a-a00d-10d7be7eac97.jpg)
+な感じで、タブ区切りにして読み込むと、
+![TSVedit](https://user-images.githubusercontent.com/34468098/209468844-36f058c2-1739-4965-9fe3-440e3c091e81.jpg)
+な感じで、表で編集できます。  
+このうち1行目と ID,Platform,Path 列については、取り込むとき照合に使うので変更不可とします。  
+他は変更可ですが、書式が決まっている列があります。 
+- Rating: 1~5の整数または空白
+- Runa,Favo,Hide,Kids: 0か1
+- Date: YYYY-MM-DD 形式の日付または空白
+編集に使わない列は、列ごと削除できます。  
+
+編集結果を取り込むときは  
+![import](https://user-images.githubusercontent.com/34468098/209469156-b1538744-b47c-492d-acd3-9120e538d45a.jpg)
+参照…ボタンでファイルを選んでからImportボタンで実行します。  
