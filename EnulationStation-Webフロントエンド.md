@@ -84,7 +84,7 @@ MetaDataの編集フォームです。
 同様に Submit ボタンで反映、 Quit ボタンで撤回。  
 
 ## Scraper 追加機能 
-(NullPopPoCustom専用)
+(NullPopPoCustom専用)  
 ![extra](https://user-images.githubusercontent.com/34468098/209465995-85d9cfa0-c12a-4801-8fc1-ca05dd8c74e7.jpg)
 
 NullPopPoCustomでは、各種メディアファイルをromsには置かず、  
