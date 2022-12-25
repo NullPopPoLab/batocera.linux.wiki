@@ -14,7 +14,7 @@ MetaDataの編集ぐらいはできるようになってます。
 専用のProxyを用意するとかして使えるかもしれない。  
 
 ## ゲームリスト
-![home](https://user-images.githubusercontent.com/34468098/209464363-71813fe1-4ba0-4ec3-9cae-336c26830495.jpg)
+![home](https://user-images.githubusercontent.com/34468098/209464363-71813fe1-4ba0-4ec3-9cae-336c26830495.jpg)  
 
 Rating, Favorite, Hidden については、リストから直接変更できます。  
 その他、  
@@ -23,14 +23,14 @@ Rating, Favorite, Hidden については、リストから直接変更できま�
 - Import ボタンで一覧(に対応するMetaData)のTSV取り込み
 
 ## メディアビュア
-![ssv](https://user-images.githubusercontent.com/34468098/209464553-6cefbe42-dd7c-430b-b470-5987f58d34ca.jpg)
+![ssv](https://user-images.githubusercontent.com/34468098/209464553-6cefbe42-dd7c-430b-b470-5987f58d34ca.jpg)  
 
 Screenshots については、ゲーム一覧の代わりにビュアが開きます。  
 - ← → ボタンでファイル変更
 - × ボタンで終了
 
 ## ゲームビュー
-![gameview](https://user-images.githubusercontent.com/34468098/209464782-e9c112f4-1a7b-4c8d-9e89-b030b5c3fc95.jpg)
+![gameview](https://user-images.githubusercontent.com/34468098/209464782-e9c112f4-1a7b-4c8d-9e89-b030b5c3fc95.jpg)  
 
 ゲーム一覧から Detail ボタンで当該ゲームについてのページが開きます。  
 MetaData に登録されているメディアは、ここから閲覧できます。 
@@ -41,7 +41,7 @@ MetaData に登録されているメディアは、ここから閲覧できま�
 - Quit ボタンで一覧に戻る
 
 ## Metaエディタ
-![metaedit](https://user-images.githubusercontent.com/34468098/209464898-5793062f-76f4-4c5c-bf60-58c044bf1bd4.jpg)
+![metaedit](https://user-images.githubusercontent.com/34468098/209464898-5793062f-76f4-4c5c-bf60-58c044bf1bd4.jpg)  
 
 MetaDataの編集フォームです。  
 メディアファイルと集計データに関するものは編集対象から除外されます。  
@@ -75,7 +75,7 @@ MetaDataの編集フォームです。
 - Quit ボタン: 編集内容を撤回して戻る
 
 ### ジャンル選択
-![genres](https://user-images.githubusercontent.com/34468098/209465593-c4dc333c-cd24-4616-bc2a-771f369f44c2.jpg)
+![genres](https://user-images.githubusercontent.com/34468098/209465593-c4dc333c-cd24-4616-bc2a-771f369f44c2.jpg)  
 
 複数選択可。  
 [ジャンル説明](https://github.com/NullPopPoLab/batocera.linux/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%AB)
@@ -85,7 +85,7 @@ MetaDataの編集フォームです。
 
 ## Scraper 追加機能 
 (NullPopPoCustom専用)  
-![extra](https://user-images.githubusercontent.com/34468098/209465995-85d9cfa0-c12a-4801-8fc1-ca05dd8c74e7.jpg)
+![extra](https://user-images.githubusercontent.com/34468098/209465995-85d9cfa0-c12a-4801-8fc1-ca05dd8c74e7.jpg)  
 
 NullPopPoCustomでは、各種メディアファイルをromsには置かず、  
 /userdata/scraper/システム名/ゲーム名/ に集めるようになっています。  
@@ -116,10 +116,10 @@ URLと相対pathは : があるかで判定されます←手抜き
 Excelでも編集は可。最近のはよくわかんないけど、10年ぐらい前はUTF-8と相性悪くて  
 一旦メモ帳で開いたのを全コピー→Excelペーストとかいった変態手順を要したので  
 推奨はしてない。  
-![TSV](https://user-images.githubusercontent.com/34468098/209468801-8afe213a-674c-403a-a00d-10d7be7eac97.jpg)
+![TSV](https://user-images.githubusercontent.com/34468098/209468801-8afe213a-674c-403a-a00d-10d7be7eac97.jpg)  
 な感じで、タブ区切りにして読み込むと、  
 (なお、引用符で囲まれたフィールド云々をonにすると正常動作しない)←手抜き  
-![TSVedit](https://user-images.githubusercontent.com/34468098/209468844-36f058c2-1739-4965-9fe3-440e3c091e81.jpg)
+![TSVedit](https://user-images.githubusercontent.com/34468098/209468844-36f058c2-1739-4965-9fe3-440e3c091e81.jpg)  
 な感じで、表で編集できます。  
 (複数行系の項目については、表にする意味ないし操作性悪いだけなので敢えて除外)  
 このうち1行目と ID,Platform,Path 列については、取り込むとき照合に使うので変更不可とします。  
@@ -130,5 +130,5 @@ Excelでも編集は可。最近のはよくわかんないけど、10年ぐら�
 編集に使わない列は、列ごと削除できます。  
 
 編集結果を取り込むときは  
-![import](https://user-images.githubusercontent.com/34468098/209469156-b1538744-b47c-492d-acd3-9120e538d45a.jpg)
+![import](https://user-images.githubusercontent.com/34468098/209469156-b1538744-b47c-492d-acd3-9120e538d45a.jpg)  
 参照…ボタンでファイルを選んでからImportボタンで実行します。  
