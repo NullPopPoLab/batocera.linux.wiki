@@ -109,6 +109,10 @@ Batocera.linuxは超多機能ですが、その反面UIがごちゃついて扱�
 で、romsが空の状態で起動するとEmulationStationの画面真っ黒な現象があります。  
 ただメニュー操作は可能だしネットワークも生きてるので、romsになんか入れてリスト更新すれば解決できます。  
 
+### 本家の更新に追いついてない
+現状、本家Batocera34ベースですが、RetroArchなんかは33のままです。  
+(Batocera35ビルドできなくて困ってる)
+
 ## その他
 
 [新看板](https://github.com/users/NullPopPoLab/projects/5/views/1)  
