@@ -13,7 +13,7 @@
 ## NullPopPo Customの特徴
 
 ### [16ボタンなゲームコントローラ](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D%E6%B8%88%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9)前提
-近年のゲームコントローラはPSやXboxが基準とした仕様になっていて、  
+近年のゲームコントローラはPSやXboxを基準とした仕様になっていて、  
 ストリートファイターⅡ以降の6ボタン構成が適用できなくなっている上、  
 DirectXのDirectInput→XInputでデグレードされた仕様で標準化されてるので  
 各種レトロゲーム製品でもボタンアサイン無理矢理で、ぶっちゃけ遊び心地よくない。  
