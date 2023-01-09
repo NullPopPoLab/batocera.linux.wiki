@@ -77,7 +77,7 @@ Batocera.linuxでは現行品ベースでアサインするようになってい
 本家Batocera.linuxのディレクトリ構成のままファイル数が増えるとごちゃつくので  
 問題ない程度に整理しています。  
 
-また、EmulationStationのWebサーバ/フロントエンド機能を拡充し  
+また、EmulationStationのWebサーバ/[フロントエンド機能](https://github.com/NullPopPoLab/batocera.linux/wiki/EnulationStation-Web%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89)を拡充し  
 メタデータの編集や関連情報のまとめなどにも対応します。  
 
 ### UI整備
