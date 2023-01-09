@@ -15,7 +15,7 @@
 ### [16ボタンなゲームコントローラ](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D%E6%B8%88%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9)前提
 近年のゲームコントローラはPSやXboxが基準とした仕様になっていて、  
 ストリートファイターⅡ以降の6ボタン構成が適用できなくなっている上、  
-DirectXのDirectInput→Xinputでデグレードされた仕様で標準化されてるので  
+DirectXのDirectInput→XInputでデグレードされた仕様で標準化されてるので  
 各種レトロゲーム製品でもボタンアサイン無理矢理で、ぶっちゃけ遊び心地よくない。  
 
 というわけで、この点を最重要事項としています。  
@@ -95,6 +95,9 @@ Batocera.linuxは超多機能ですが、その反面UIがごちゃついて扱�
 細かい変更点は[変更箇所](https://github.com/NullPopPoLab/batocera.linux/wiki/%E5%A4%89%E6%9B%B4%E7%AE%87%E6%89%80)参照  
 
 ## NullPopPo Customの欠点
+
+### XInputコントローラのことなんか一切考慮してない
+16ボタン前提なので。
 
 ### NetPlay非対応
 前述のとおり、互換性のない変更を行っているため封印
