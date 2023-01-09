@@ -1,5 +1,5 @@
 # 最高のレトロゲーム環境をつくろう
-なコンセプトで、理想形に近い [Batocera.linux](https://batocera.org/) をさらに魔改造してみた。  
+なコンセプトで、理想形に近い [Batocera.linux](https://batocera.org/) からさらに魔改造してみた。  
 あくまで個人的な理想形を追求したものであるということで、本家にプルリクとかしないよ。  
 [差分とりやすいブランチ構成](https://github.com/NullPopPoLab/batocera.linux/wiki/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E6%A7%8B%E6%88%90)にしてあるので、各自で欲しいとこだけdiffってもってくのもあり。  
 
