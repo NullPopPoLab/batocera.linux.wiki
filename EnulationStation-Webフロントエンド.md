@@ -133,3 +133,8 @@ Excelでも編集は可。最近のはよくわかんないけど、10年ぐら�
 編集結果を取り込むときは  
 ![import](https://user-images.githubusercontent.com/34468098/209469156-b1538744-b47c-492d-acd3-9120e538d45a.jpg)  
 参照…ボタンでファイルを選んでからImportボタンで実行します。  
+
+## 開発者向け
+
+web開発者向けに[開発支援プロクシ](https://github.com/NullPopPoLab/BatoceraProxy)を用意しました。  
+これにより、初歩的なweb開発スキルのみでフロントエンド部分を自作できるようになります。  
