@@ -13,6 +13,8 @@ MetaDataの編集ぐらいはできるようになってます。
 それでこの度、そのMetaData編集を含めていろいろ実装してみました。  
 いくつかの機能はNullPopPoCustom専用ですが、本家Batoceraでも互換性のある部分なら  
 専用のProxyを用意するとかして使えるかもしれない。  
+というか[用意しました。](https://github.com/NullPopPoLab/BatoceraProxy)  
+これにより、初歩的なweb開発スキルのみでフロントエンド部分を自作できるようになります。  
 
 ## ゲームリスト
 ![home](https://user-images.githubusercontent.com/34468098/209464363-71813fe1-4ba0-4ec3-9cae-336c26830495.jpg)  
@@ -133,8 +135,3 @@ Excelでも編集は可。最近のはよくわかんないけど、10年ぐら�
 編集結果を取り込むときは  
 ![import](https://user-images.githubusercontent.com/34468098/209469156-b1538744-b47c-492d-acd3-9120e538d45a.jpg)  
 参照…ボタンでファイルを選んでからImportボタンで実行します。  
-
-## 開発者向け
-
-web開発者向けに[開発支援プロクシ](https://github.com/NullPopPoLab/BatoceraProxy)を用意しました。  
-これにより、初歩的なweb開発スキルのみでフロントエンド部分を自作できるようになります。  
