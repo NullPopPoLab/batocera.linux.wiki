@@ -121,3 +121,4 @@ RetroArchなんかは33時代のままです。
 
 [新看板](https://github.com/users/NullPopPoLab/projects/5/views/1)  
 [旧看板](https://github.com/users/NullPopPoLab/projects/3)   
+[業務日誌](https://note.com/nullpoppo_lab)
